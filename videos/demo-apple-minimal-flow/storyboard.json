@@ -1,0 +1,229 @@
+{
+  "version": "4.0.0",
+  "slug": "demo-apple-minimal-flow",
+  "title": "极简心流重启 · 苹果白银 + 暗夜极光示范片",
+  "description": "v4 整片流水线旗舰示范片：70% 苹果/瑞士极简银白 + 30% Linear 暗夜极光反转，含 7 块标准 60fps UI 积木 + 1 镜 L0+L1 定制钛金属手机高潮镜，精确踩准 ODESZA 120 BPM 38 拍（19.00s）。",
+  "copy": "每天 240 次弹窗，正在偷走你的深度心流。\n锁屏每隔 3.5 分钟响一次，每一次被打断，大脑平均需要 23 分钟才能重新找回专注。\n同样工作 8 小时，碎片响应只会越忙越累；而苹果极简心流协议，用 90 分钟免打扰窗口一键清场。\n深度心流模式开启后，连续专注飙升至 142 分钟，晚间精力留存 86 分。\n真正毁掉专注力的，从来不是手机本身，而是毫无边界的实时打断。\n从今晚开始，把注意力还给自己。",
+  "styleKitId": "kit-minimal-duo",
+  "pacingId": "pace-3sec-hook-punch",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "audio": {
+    "bpm": 120,
+    "beatOffsetSec": 0,
+    "bgmPath": "./audio/demo-120bpm.wav",
+    "bgmStartSec": 0,
+    "bgmGainDb": -4,
+    "sfxGainDb": 0,
+    "fadeInSec": 0.25,
+    "fadeOutSec": 0.6
+  },
+  "scenes": [
+    {
+      "id": "s01-hook",
+      "title": "01 · 动能大字抛痛点钩子",
+      "chapter": "开场钩子",
+      "type": "hero-kinetic-title",
+      "themeRole": "primary",
+      "l0Backdrop": "silver-grid-canvas",
+      "timing": { "mode": "beats", "count": 4 },
+      "transition": { "type": "cut", "durationSec": 0 },
+      "props": {
+        "eyebrow": "DEEP FLOW OS · 2026",
+        "lines": ["每天 240 次弹窗", "正在偷走你的深度心流"],
+        "highlightWord": "深度心流",
+        "subtitle": "不是你不够自律，而是你的注意力被设计成了碎片",
+        "footerTag": "01 / 注意力重启"
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "role": "impact", "gainDb": -5, "note": "首拍落点重击" },
+        { "atLocalBeat": 0.75, "role": "whoosh", "gainDb": -7, "note": "第二行主标题切入" },
+        { "atLocalBeat": 2.0, "role": "pop", "gainDb": -8, "note": "副标玻璃卡浮现" }
+      ]
+    },
+    {
+      "id": "s02-lockscreen",
+      "title": "02 · 苹果锁屏通知轰炸",
+      "chapter": "痛点放大",
+      "type": "hook-lockscreen-flood",
+      "themeRole": "primary",
+      "l0Backdrop": "aurora-mesh-canvas",
+      "timing": { "mode": "beats", "count": 5 },
+      "transition": { "type": "flash-cut", "durationSec": 0.22 },
+      "props": {
+        "clockTime": "09:41",
+        "dateLabel": "星期二 · 12月8日",
+        "alertCount": 240,
+        "caption": "平均每 3.5 分钟被打断一次",
+        "notifications": [
+          { "app": "工作群", "time": "刚刚", "title": "@所有人 急！方案再改一版", "body": "老板刚发了 6 条 59 秒语音...", "color": "#34C759" },
+          { "app": "热点推送", "time": "1分钟前", "title": "突发！全网热议这件小事", "body": "点击查看 10 万+ 实时评论", "color": "#FF3B30" },
+          { "app": "邮件提醒", "time": "2分钟前", "title": "未读回执 (38)", "body": "您有 14 项待审批与抄送事项", "color": "#0071E3" },
+          { "app": "日历", "time": "3分钟前", "title": "临时对齐会 · 5分钟后开始", "body": "会议室 B3 · 参会人 12 位", "color": "#FF9500" }
+        ]
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "role": "whoosh", "gainDb": -6, "note": "闪切转入锁屏" },
+        { "atLocalBeat": 0.5, "role": "pop", "gainDb": -8, "note": "通知 1 弹出" },
+        { "atLocalBeat": 1.0, "role": "pop", "gainDb": -8, "note": "通知 2 弹出" },
+        { "atLocalBeat": 1.5, "role": "pop", "gainDb": -8, "note": "通知 3 弹出" },
+        { "atLocalBeat": 2.0, "role": "click", "gainDb": -7, "note": "通知 4 落地" }
+      ]
+    },
+    {
+      "id": "s03-switch-tax",
+      "title": "03 · 暗夜极光 · 23 分钟切换税",
+      "chapter": "反差揭晓",
+      "type": "data-big-counter",
+      "themeRole": "accent",
+      "l0Backdrop": "spectrum-pulse-canvas",
+      "timing": { "mode": "beats", "count": 4 },
+      "transition": { "type": "zoom-punch", "durationSec": 0.32 },
+      "props": {
+        "eyebrow": "COGNITIVE TAX",
+        "label": "每次被打断后，重回深度专注所需时间",
+        "from": 0,
+        "to": 23,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": " min",
+        "delta": "一天损失 3.8 小时",
+        "caption": "大脑不是电脑，频繁切窗口会留下严重的「注意力残影」"
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "role": "impact", "gainDb": -4, "note": "切入暗夜极光重击" },
+        { "atLocalBeat": 0.5, "role": "data", "gainDb": -6, "note": "23 分钟数字飙升" },
+        { "atLocalBeat": 2.0, "role": "pop", "gainDb": -7, "note": "损失胶囊弹出" }
+      ]
+    },
+    {
+      "id": "s04-compare-vs",
+      "title": "04 · 碎片响应 VS 极简心流协议",
+      "chapter": "方案对比",
+      "type": "ui-compare-vs",
+      "themeRole": "primary",
+      "l0Backdrop": "silver-grid-canvas",
+      "timing": { "mode": "beats", "count": 5 },
+      "transition": { "type": "whip-pan-up", "durationSec": 0.3 },
+      "props": {
+        "eyebrow": "CONTRAST",
+        "title": "同样 8 小时，差距在哪里？",
+        "leftTitle": "碎片化响应模式",
+        "leftBadge": "传统内耗",
+        "leftPoints": [
+          "通知常开，随时秒回群消息",
+          "任务切换 40+ 次，毫无沉淀",
+          "下班极度疲惫但核心事没做"
+        ],
+        "rightTitle": "苹果极简心流协议",
+        "rightBadge": "深度心流",
+        "rightPoints": [
+          "90 分钟免打扰窗 + 批量处理",
+          "单屏单焦点，只保留当前目标",
+          "3 小时完成全天高价值产出"
+        ]
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "role": "whoosh", "gainDb": -6, "note": "上甩切回极简银白" },
+        { "atLocalBeat": 1.0, "role": "impact", "gainDb": -7, "note": "VS 徽章重砸" },
+        { "atLocalBeat": 2.0, "role": "pop", "gainDb": -6, "note": "心流协议胜出卡弹出" }
+      ]
+    },
+    {
+      "id": "s05-hero-climax",
+      "title": "05 · [定制高潮镜] 钛金属玻璃手机一键开启心流",
+      "chapter": "核心高潮",
+      "type": "custom:./scenes/HeroGlassPhone.tsx",
+      "themeRole": "accent",
+      "timing": { "mode": "beats", "count": 7 },
+      "transition": { "type": "iris-wipe", "durationSec": 0.42 },
+      "props": {
+        "eyebrow": "DEEP FLOW OS · ACTIVATED",
+        "headline": "一键重启深度心流",
+        "subline": "屏蔽 240 次后台噪音 · 拿回 90 分钟完整专注",
+        "focusFrom": 24,
+        "focusTo": 98,
+        "timerDisplay": "89:59",
+        "blockedCount": 240
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "role": "impact", "gainDb": -3, "note": "主副歌 Drop 虹彩光环展开" },
+        { "atLocalBeat": 1.0, "role": "click", "gainDb": -4, "note": "iOS 深度心流开关拨亮" },
+        { "atLocalBeat": 1.5, "role": "data", "gainDb": -6, "note": "专注度 24% -> 98% 攀升" },
+        { "atLocalBeat": 3.0, "role": "pop", "gainDb": -7, "note": "卫星玻璃卡片浮现" }
+      ]
+    },
+    {
+      "id": "s06-bento-metrics",
+      "title": "06 · 开启后的 4 项 Bento 变化",
+      "chapter": "成果数据",
+      "type": "ui-bento-metrics",
+      "themeRole": "primary",
+      "l0Backdrop": "silver-grid-canvas",
+      "timing": { "mode": "beats", "count": 5 },
+      "transition": { "type": "whip-pan-left", "durationSec": 0.3 },
+      "props": {
+        "eyebrow": "BENTO METRICS",
+        "title": "心流模式开启后的 4 项关键变化",
+        "items": [
+          { "label": "深度专注连续时长", "value": 142, "suffix": "min", "delta": "+215%", "note": "单日进入心流 2.4 次", "span": 2 },
+          { "label": "无效弹窗拦截", "value": 240, "suffix": "次", "delta": "100%", "note": "自动折叠非紧急消息", "span": 1 },
+          { "label": "任务切换损耗", "value": 12, "suffix": "%", "delta": "-78%", "note": "大幅减少认知残影", "span": 1 },
+          { "label": "晚间精力留存", "value": 86, "suffix": "分", "delta": "+41%", "note": "告别下班后的大脑掏空感", "span": 2 }
+        ]
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "role": "whoosh", "gainDb": -6, "note": "切入苹果 Bento 网格" },
+        { "atLocalBeat": 0.5, "role": "pop", "gainDb": -8, "note": "主卡片弹出" },
+        { "atLocalBeat": 1.5, "role": "data", "gainDb": -6, "note": "四项数字齐涨" }
+      ]
+    },
+    {
+      "id": "s07-verdict-stamp",
+      "title": "07 · 暗夜极光 · 核心真相盖章",
+      "chapter": "反转定调",
+      "type": "fx-slam-stamp",
+      "themeRole": "accent",
+      "l0Backdrop": "spectrum-pulse-canvas",
+      "timing": { "mode": "beats", "count": 4 },
+      "transition": { "type": "flash-cut", "durationSec": 0.22 },
+      "props": {
+        "eyebrow": "FINAL VERDICT",
+        "statement": "真正毁掉专注力的，从来不是手机本身",
+        "subStatement": "而是毫无边界的实时打断机制",
+        "stampText": "核心真相",
+        "stampColor": "#FF3B30"
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "role": "whoosh", "gainDb": -6, "note": "闪切进入定调卡" },
+        { "atLocalBeat": 0.85, "role": "impact", "gainDb": -3, "note": "核心真相红色大章重砸" }
+      ]
+    },
+    {
+      "id": "s08-outro-cta",
+      "title": "08 · 极简银白互动收尾",
+      "chapter": "互动收尾",
+      "type": "outro-cta-card",
+      "themeRole": "primary",
+      "l0Backdrop": "aurora-mesh-canvas",
+      "timing": { "mode": "beats", "count": 4 },
+      "transition": { "type": "fade-blur", "durationSec": 0.36 },
+      "props": {
+        "brandMark": "FLOW",
+        "headline": "从今晚开始，把注意力还给自己",
+        "subtitle": "点赞收藏这期极简协议，下次走神时随时回看",
+        "actions": ["♥ 点赞", "★ 收藏", "＋ 关注"],
+        "loopPrompt": "评论区打「心流」，领取同款免打扰配置清单"
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "role": "whoosh", "gainDb": -7, "note": "柔光过渡收尾" },
+        { "atLocalBeat": 1.0, "role": "pop", "gainDb": -7, "note": "点赞点亮" },
+        { "atLocalBeat": 1.5, "role": "click", "gainDb": -7, "note": "收藏点亮" },
+        { "atLocalBeat": 2.0, "role": "data", "gainDb": -6, "note": "关注点亮定格" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "motion-video-studio",
+  "version": "4.2.0",
+  "private": true,
+  "description": "AI-native 60fps deterministic 9:16/16:9 motion video studio, 30-block Video UI Kit, physical brushwork engines, and 270-skin Creator Asset Library (MCP App + Desktop Sidecar).",
+  "license": "MIT",
+  "scripts": {
+    "setup": "npm --prefix studio-core install && npm --prefix plugin-motion-library install && npm --prefix plugin-motion-library run build && node scripts/setup-demo-audio.mjs",
+    "studio": "node studio-core/cli/vstudio.mjs open videos/demo-hongren-zhedaicun",
+    "studio:hongren": "node studio-core/cli/vstudio.mjs open videos/demo-hongren-zhedaicun",
+    "studio:apple": "node studio-core/cli/vstudio.mjs open videos/demo-apple-minimal-flow",
+    "preview:hongren": "node studio-core/cli/vstudio.mjs preview videos/demo-hongren-zhedaicun --contact-sheet",
+    "preview:apple": "node studio-core/cli/vstudio.mjs preview videos/demo-apple-minimal-flow --contact-sheet",
+    "render:hongren": "node studio-core/cli/vstudio.mjs render videos/demo-hongren-zhedaicun --fps 60",
+    "render:apple": "node studio-core/cli/vstudio.mjs render videos/demo-apple-minimal-flow --fps 60",
+    "panel": "node plugin-motion-library/sidecars/motion_window/window-sidecar.mjs --library-dir=./assets --port=43921",
+    "panel:headless": "node plugin-motion-library/sidecars/motion_window/window-sidecar.mjs --library-dir=./assets --port=43921 --no-open",
+    "sync:previews": "node assets/scripts/fetch-style-previews.mjs",
+    "sync:libs": "node scripts/sync-open-source-libs.mjs",
+    "index:ui": "node assets/scripts/build-ui-index.mjs",
+    "typecheck": "npm --prefix studio-core run typecheck",
+    "build": "npm --prefix studio-core run build && npm --prefix plugin-motion-library run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

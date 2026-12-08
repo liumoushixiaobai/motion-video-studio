@@ -1,0 +1,300 @@
+{
+  "version": "1.1.0",
+  "updatedAt": "2026-12-08T14:25:16.983Z",
+  "activeKitId": "kit-mxesk0qf-reuc",
+  "items": [
+    {
+      "id": "kit-mxesk0qf-reuc",
+      "name": "弘仁（渐江） · 单风格锁",
+      "mode": "single",
+      "description": "350 年前的中国现代派几何大师：以干笔折带皴将黄山奇石解构为冷峻利落的方折几何块面，寒洁超尘。",
+      "roles": [
+        {
+          "role": "primary",
+          "label": "全片主视觉",
+          "ratio": "100%",
+          "uiStyleId": "ui-art-hongren-huangshan",
+          "note": "弘仁（渐江）· 清初 · 黄山干笔方折冷逸山水"
+        }
+      ],
+      "sfxPalette": {
+        "whoosh": "sfx-foley-paper-slide",
+        "pop": "sfx-props-drip",
+        "impact": "sfx-impact-deep-soft",
+        "click": "sfx-foley-wood-touch",
+        "data": "sfx-shimmer-short-soft"
+      },
+      "defaultPacingId": "pace-3sec-hook-punch"
+    },
+    {
+      "id": "kit-minimal-flagship",
+      "name": "苹果极简旗舰 · 单风格锁",
+      "mode": "single",
+      "description": "全片锁死「苹果极简 · 液态毛玻璃」+ 轻盈清脆极简音色包，适合高端科普、设计美学、效率工具与单风格示例片。",
+      "roles": [
+        {
+          "role": "primary",
+          "label": "全片主视觉",
+          "ratio": "100%",
+          "uiStyleId": "ui-apple-minimal",
+          "note": "统一留白、20px 玻璃卡与冷灰微投影"
+        }
+      ],
+      "sfxPalette": {
+        "whoosh": "sfx-whoosh-fast-soft",
+        "pop": "sfx-pop-medium-bubble",
+        "impact": "sfx-impact-deep-soft",
+        "click": "sfx-click-button-soft",
+        "data": "sfx-data-bar-grow"
+      },
+      "defaultPacingId": "pace-3sec-hook-punch",
+      "recommendedBpm": {
+        "min": 100,
+        "ideal": 120,
+        "max": 128
+      },
+      "suitableCopyTags": [
+        "科普拆解",
+        "设计美学",
+        "效率工具",
+        "产品发布",
+        "数据指标",
+        "极简高级",
+        "对话/通知"
+      ],
+      "appleTokens": {
+        "mode": "light",
+        "canvas": "#F5F5F7",
+        "surface": "#FFFFFF",
+        "ink": "#1D1D1F",
+        "muted": "#6E6E73",
+        "accent": "#0071E3",
+        "accentSoft": "rgba(0, 113, 227, 0.10)",
+        "border": "rgba(0, 0, 0, 0.08)",
+        "radius": 20
+      }
+    },
+    {
+      "id": "kit-pixel-arcade",
+      "name": "16-Bit 复古像素 · 双色明暗",
+      "mode": "palette",
+      "description": "以「复古像素街机 HUD」为主舞台，穿插「经典像素桌面视窗」做浅色高光/弹窗对比，全片严格 0px 像素硬角与游戏音色。",
+      "roles": [
+        {
+          "role": "primary",
+          "label": "主舞台 · 像素街机",
+          "ratio": "75%",
+          "uiStyleId": "ui-pixel-arcade",
+          "note": "午夜蓝像素网格、血条、金币计数与高燃卡点"
+        },
+        {
+          "role": "secondary",
+          "label": "亮色视窗 · 经典桌面",
+          "ratio": "25%",
+          "uiStyleId": "ui-pixel-mac",
+          "note": "浅米灰经典 OS 弹窗、对比表格与反转揭晓"
+        }
+      ],
+      "sfxPalette": {
+        "whoosh": "sfx-zip-in-hard",
+        "pop": "sfx-pop-large-bubble",
+        "impact": "sfx-impact-heavy-firm",
+        "click": "sfx-keyboard-letter-firm",
+        "data": "sfx-money-coin-drop"
+      },
+      "defaultPacingId": "pace-128bpm-drop",
+      "recommendedBpm": {
+        "min": 120,
+        "ideal": 128,
+        "max": 140
+      },
+      "suitableCopyTags": [
+        "高潮爆点",
+        "游戏拆解",
+        "鼓点卡点",
+        "数值机制",
+        "冲突对比",
+        "复古怀旧",
+        "排行榜单"
+      ],
+      "appleTokens": {
+        "mode": "dark",
+        "canvas": "#111327",
+        "surface": "#1B2042",
+        "ink": "#F8FAFC",
+        "muted": "#94A3D8",
+        "accent": "#FFD43B",
+        "accentSoft": "rgba(255, 212, 59, 0.16)",
+        "border": "#F8FAFC",
+        "radius": 0
+      }
+    },
+    {
+      "id": "kit-minimal-duo",
+      "name": "极简白主讲 + 暗夜极光反转（双风格）",
+      "mode": "palette",
+      "description": "70% 瑞士极简白网格讲解 + 30% Linear 暗夜极光高潮反转，黑白切换带来极强的电影级呼吸感。",
+      "roles": [
+        {
+          "role": "primary",
+          "label": "主视觉 · 瑞士极简白",
+          "ratio": "70%",
+          "uiStyleId": "ui-swiss-bento",
+          "note": "日常原理、数据 Bento 网格与清单展示"
+        },
+        {
+          "role": "accent",
+          "label": "高潮反转 · 暗夜极光",
+          "ratio": "30%",
+          "uiStyleId": "ui-linear-aurora",
+          "note": "开场钩子、颠覆结论与核心大字收尾"
+        }
+      ],
+      "sfxPalette": {
+        "whoosh": "sfx-swipe-fast-soft",
+        "pop": "sfx-appear-burst",
+        "impact": "sfx-bass-808-short",
+        "click": "sfx-click-button-soft",
+        "data": "sfx-tone-ding-high"
+      },
+      "defaultPacingId": "pace-silence-punchline",
+      "recommendedBpm": {
+        "min": 96,
+        "ideal": 116,
+        "max": 126
+      },
+      "suitableCopyTags": [
+        "金句反转",
+        "冲突对比",
+        "反常识",
+        "AI科技",
+        "原理科普",
+        "效率工具",
+        "高潮爆点"
+      ],
+      "appleTokens": {
+        "mode": "hybrid",
+        "canvas": "#FAFAFA",
+        "surface": "#FFFFFF",
+        "ink": "#09090B",
+        "muted": "#71717A",
+        "accent": "#FF4D00",
+        "accentSoft": "rgba(255, 77, 0, 0.10)",
+        "accentDark": "#6366F1",
+        "border": "#E4E4E7",
+        "radius": 14
+      }
+    },
+    {
+      "id": "kit-douyin-burst",
+      "name": "抖音高完播拆解 · 三风格色板",
+      "mode": "palette",
+      "description": "克制的三风格协同：主讲高级极简白 + 钩子/实锤新粗野撞色 + 历史案例纸质报刊，既有爆点又不杂乱。",
+      "roles": [
+        {
+          "role": "primary",
+          "label": "主讲解 · 苹果玻璃白",
+          "ratio": "65%",
+          "uiStyleId": "ui-apple-minimal",
+          "note": "结构拆解、核心论点与清晰图表"
+        },
+        {
+          "role": "accent",
+          "label": "爆点钩子 · 新粗野波普",
+          "ratio": "20%",
+          "uiStyleId": "ui-neobrutalism",
+          "note": "前3秒强钩子、价格暴击与重击盖章"
+        },
+        {
+          "role": "secondary",
+          "label": "案例引用 · 纸质报刊",
+          "ratio": "15%",
+          "uiStyleId": "ui-editorial-paper",
+          "note": "背景溯源、数据出处与案例卡片"
+        }
+      ],
+      "sfxPalette": {
+        "whoosh": "sfx-whoosh-fast-hard",
+        "pop": "sfx-pop-large-bubble",
+        "impact": "sfx-impact-deep-firm",
+        "click": "sfx-click-button-firm",
+        "data": "sfx-money-card-tap"
+      },
+      "defaultPacingId": "pace-3sec-hook-punch",
+      "recommendedBpm": {
+        "min": 116,
+        "ideal": 122,
+        "max": 132
+      },
+      "suitableCopyTags": [
+        "冲突对比",
+        "对话/通知",
+        "高潮爆点",
+        "金句反转",
+        "价格暴击",
+        "干货拆解",
+        "案例实锤"
+      ],
+      "appleTokens": {
+        "mode": "hybrid",
+        "canvas": "#F5F5F7",
+        "surface": "#FFFFFF",
+        "ink": "#1D1D1F",
+        "muted": "#6E6E73",
+        "accent": "#0071E3",
+        "accentSoft": "rgba(0, 113, 227, 0.10)",
+        "accentPop": "#FF3B5C",
+        "border": "rgba(15, 23, 42, 0.09)",
+        "radius": 20
+      }
+    },
+    {
+      "id": "kit-finance-gold",
+      "name": "黑金财经商业 · 单风格锁",
+      "mode": "single",
+      "description": "全片锁定「黑金财经数据大屏」+ 史诗重拍与图表音效，适合商业财报、经济拆解与高端榜单视频。",
+      "roles": [
+        {
+          "role": "primary",
+          "label": "全片主视觉 · 黑金大屏",
+          "ratio": "100%",
+          "uiStyleId": "ui-black-gold",
+          "note": "黑金边框、等宽数据大屏与涨跌徽章"
+        }
+      ],
+      "sfxPalette": {
+        "whoosh": "sfx-reverse-whoosh-medium-strong",
+        "pop": "sfx-money-card-tap",
+        "impact": "sfx-cinematic-drum-big",
+        "click": "sfx-mechanical-latch-light",
+        "data": "sfx-data-chart-reveal"
+      },
+      "defaultPacingId": "pace-3beat-escalate",
+      "recommendedBpm": {
+        "min": 72,
+        "ideal": 116,
+        "max": 124
+      },
+      "suitableCopyTags": [
+        "数据指标",
+        "商业财经",
+        "财报拆解",
+        "排行榜单",
+        "递进论证",
+        "价格对比",
+        "深度拆解"
+      ],
+      "appleTokens": {
+        "mode": "dark",
+        "canvas": "#0B0A08",
+        "surface": "#1C1812",
+        "ink": "#FEFCE8",
+        "muted": "#B8A98E",
+        "accent": "#F59E0B",
+        "accentSoft": "rgba(245, 158, 11, 0.14)",
+        "border": "rgba(234, 179, 8, 0.34)",
+        "radius": 14
+      }
+    }
+  ]
+}

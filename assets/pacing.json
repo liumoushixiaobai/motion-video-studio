@@ -1,0 +1,742 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-05T09:38:11.060Z",
+  "items": [
+    {
+      "id": "pacing-all-my-people-128bpm-60s",
+      "name": "All My People · 128BPM 无人声四幕高燃卡点（60s）",
+      "source": "custom",
+      "category": "卡点节奏",
+      "bpm": 128,
+      "cutInterval": "0.23s ~ 1.88s",
+      "idealDuration": "60s (128拍 / 32小节)",
+      "favorite": false,
+      "tags": [
+        "128BPM",
+        "无人声快闪",
+        "All My People",
+        "坐杀博徒",
+        "双Drop卡点",
+        "游戏系统拆解"
+      ],
+      "description": "专为无人声纯视觉大字快闪（Don't Blink 风格）设计的 32 小节 128 拍卡点骨架：前 15s 副歌强拍抛悬念钩子 -> 15–22.5s 鼓点骤停 Breakdown 铺垫反差 -> 22.5–30s 2拍/1拍/半拍切分加速快闪蓄力 -> 30s 主副歌 Drop 炸出核心机制（钻石狂潮同款高爽感爆发） -> 44s 两拍鼓花停顿盖章 -> 45–60s「坐杀博徒」器乐最高潮揭晓终极反转并定格互动收尾。",
+      "audioTip": "适配《All My People》128.000 BPM（推荐截取 01:15.74–02:15.74 连续32小节高燃段），保留原曲底鼓，仅在盖章与转场处叠入 -16dB 清脆玻璃态 UI 音效，全程无需人声口播。",
+      "pairedMotionIds": [
+        "riser-strobe-drop-reveal",
+        "price-drop-counter",
+        "slam-stamp",
+        "beat-pulse-camera"
+      ],
+      "refUrl": "https://www.bilibili.com/video/BV1Y64y1n7Tt",
+      "segments": [
+        {
+          "label": "副歌强拍钩子 & 灵魂三问",
+          "sec": 15,
+          "energy": 0.82,
+          "color": "#60A5FA",
+          "note": "LB 0..32：Beat 0 强拍入场，Beat 4 价格跳水，Beat 6 盖章，LB 8/10/12 与 16/18/20 三连砸卡，LB 28 炸总标题"
+        },
+        {
+          "label": "鼓点骤停 Breakdown 反差铺垫",
+          "sec": 7.5,
+          "energy": 0.42,
+          "color": "#F472B6",
+          "note": "LB 32..48：底鼓抽空制造失重悬念，配合「诱饵 / 引擎熄火」盖章"
+        },
+        {
+          "label": "Riser 2x/4x 鬼畜快闪蓄力",
+          "sec": 7.5,
+          "energy": 0.78,
+          "color": "#A855F7",
+          "note": "LB 48..64：先每 2 拍切一屏截图，后半段踩准 56/57/58.5/59.5/60/61/62/63/63.5 切分重音极限快闪冲向 30s Drop"
+        },
+        {
+          "label": "主副歌大爆发 · 核心拆解 & 鼓花盖章",
+          "sec": 15,
+          "energy": 0.95,
+          "color": "#34D399",
+          "note": "LB 64..96：30.00s 闪白+镜头冲拳炸出核心结论，每 2 拍连斩算账，LB 94 两拍鼓花停顿处盖章蓄力"
+        },
+        {
+          "label": "坐杀博徒器乐最高潮 · 终极反转 & 互动定格",
+          "sec": 15,
+          "energy": 1,
+          "color": "#FBBF24",
+          "note": "LB 96..128：45.00s 器乐高潮双曲线对撞，LB 104 全片金句暴击，LB 122/123/124/125 四连卡点弹评论气泡收尾"
+        }
+      ]
+    },
+    {
+      "id": "pace-3sec-hook-punch",
+      "name": "前 3 秒黄金钩子·三连爆点开场",
+      "source": "builtin",
+      "category": "开场钩子",
+      "bpm": 120,
+      "cutInterval": "0.5s ~ 1.0s 高频切入",
+      "idealDuration": "前 3 秒（适用 15~90s 竖屏）",
+      "favorite": true,
+      "tags": [
+        "前3秒",
+        "完播率",
+        "反常识",
+        "三连切"
+      ],
+      "description": "0.8s 抛出反常识冲突大字 → 连续 2 个 0.5s 痛点证据快切 → 1.2s 核心结论砸落定调，把划走率压到最低。",
+      "audioTip": "0.0s 立刻进人声+短促 Whoosh（不留空拍）；中间两下快切配脆 Pop；第 3 秒落点配低频重击 Slam。",
+      "pairedMotionIds": [
+        "hook-kinetic-title",
+        "slam-stamp",
+        "glitch-flash-cut"
+      ],
+      "segments": [
+        {
+          "label": "反常识钩子",
+          "sec": 0.8,
+          "energy": 0.85,
+          "color": "#FF3B5C",
+          "note": "全屏弹出 4~8 字冲突大字，直抛痛点或反直觉结果"
+        },
+        {
+          "label": "快切证据A",
+          "sec": 0.5,
+          "energy": 0.72,
+          "color": "#F59E0B",
+          "note": "0.5 秒快速闪出对比数据或截图局部特写"
+        },
+        {
+          "label": "快切证据B",
+          "sec": 0.5,
+          "energy": 0.88,
+          "color": "#F59E0B",
+          "note": "再切第二张冲击画面，制造信息密度压迫感"
+        },
+        {
+          "label": "定调落点",
+          "sec": 1.2,
+          "energy": 1,
+          "color": "#6366F1",
+          "note": "重击盖章或数字翻滚揭晓核心数字，顺畅导入正文"
+        }
+      ]
+    },
+    {
+      "id": "pace-128bpm-drop",
+      "name": "128 BPM 鼓点卡点·Build-up → Drop 爆发流",
+      "source": "builtin",
+      "category": "卡点节奏",
+      "bpm": 128,
+      "cutInterval": "铺垫 0.94s(2拍) → Drop 0.47s(1拍)",
+      "idealDuration": "30s ~ 60s 卡点高燃版",
+      "favorite": true,
+      "tags": [
+        "128BPM",
+        "鼓点卡点",
+        "Riser",
+        "Drop",
+        "爽感"
+      ],
+      "description": "严格锁定 128 BPM 网格（0.46875s/拍）：铺垫段每 2 拍切镜并推升 Riser，Drop 前留 0.15s 真空静音，落拍瞬间每拍重击缩放+高速切镜。",
+      "audioTip": "全片时间轴严格对齐 0.46875s 整数倍；Drop 前 0.15s 切掉鼓点和底噪，仅留一句干声词，落拍瞬间低音下潜 + Kick。",
+      "pairedMotionIds": [
+        "beat-pulse-camera",
+        "price-drop-counter",
+        "slam-stamp"
+      ],
+      "segments": [
+        {
+          "label": "铺垫 2拍切",
+          "sec": 0.94,
+          "energy": 0.45,
+          "color": "#38BDF8",
+          "note": "稳节奏交代背景，画面轻微推进"
+        },
+        {
+          "label": "Riser 升温",
+          "sec": 0.94,
+          "energy": 0.75,
+          "color": "#818CF8",
+          "note": "高频扫风音推升，字幕提速"
+        },
+        {
+          "label": "静音留白",
+          "sec": 0.25,
+          "energy": 0.12,
+          "color": "#475569",
+          "note": "突然抽空 BGM，抛核心转折词（如：结果呢？）"
+        },
+        {
+          "label": "Drop 1拍爆点",
+          "sec": 0.47,
+          "energy": 1,
+          "color": "#A855F7",
+          "note": "重拍砸入，舞台 1.0→1.06 弹性缩放 + 强光脉冲"
+        },
+        {
+          "label": "连击切镜",
+          "sec": 0.47,
+          "energy": 0.95,
+          "color": "#EC4899",
+          "note": "连续 3~4 拍每拍切换核心数据/画面，爽感拉满"
+        },
+        {
+          "label": "余韵定格",
+          "sec": 0.94,
+          "energy": 0.65,
+          "color": "#6366F1",
+          "note": "留出 2 拍给观众消化关键数字或结论"
+        }
+      ]
+    },
+    {
+      "id": "pace-silence-punchline",
+      "name": "抽空静音 0.25s + 反转砸点",
+      "source": "builtin",
+      "category": "反转情绪",
+      "bpm": 100,
+      "cutInterval": "常态 1.5s → 急停 0.25s → 反转爆点",
+      "idealDuration": "单次情绪反转段落（4~6s）",
+      "favorite": true,
+      "tags": [
+        "静音留白",
+        "反转",
+        "包袱",
+        "反差感"
+      ],
+      "description": "用声音与画面的“急刹车”制造极强注意力抓取：高能铺垫到一半突然一切归零静音 0.25s，再以极简干声抛反转，随后引爆新画面。",
+      "audioTip": "切入静音瞬间可叠加极短「磁带急停 Record Scratch」或干脆纯黑零音量；反转出现立刻触发故障音或重鼓。",
+      "pairedMotionIds": [
+        "glitch-flash-cut",
+        "slam-stamp",
+        "colorize-wipe-transition"
+      ],
+      "segments": [
+        {
+          "label": "情绪铺垫",
+          "sec": 1.6,
+          "energy": 0.72,
+          "color": "#64748B",
+          "note": "正常语速+BGM铺陈“看起来很合理”的预期"
+        },
+        {
+          "label": "骤停留白",
+          "sec": 0.35,
+          "energy": 0.08,
+          "color": "#1E293B",
+          "note": "音乐瞬间静音，画面定格或轻推，抓回全部注意力"
+        },
+        {
+          "label": "干声反转",
+          "sec": 0.95,
+          "energy": 0.92,
+          "color": "#EF4444",
+          "note": "只留清晰人声说核心反转句，配故障闪切"
+        },
+        {
+          "label": "新情绪展开",
+          "sec": 1.6,
+          "energy": 0.85,
+          "color": "#10B981",
+          "note": "切入新 BGM 段落与高饱和色板展开真相"
+        }
+      ]
+    },
+    {
+      "id": "pace-3beat-escalate",
+      "name": "三段递进加速（慢 → 中 → 快）",
+      "source": "builtin",
+      "category": "叙事结构",
+      "bpm": 116,
+      "cutInterval": "3.0s → 1.8s → 0.9s 递减压缩",
+      "idealDuration": "12~25s 核心论证段",
+      "favorite": false,
+      "tags": [
+        "递进",
+        "加速",
+        "压迫感",
+        "排比论证"
+      ],
+      "description": "排比列举 3 个事实/痛点时，镜头停留时长按 3:2:1 逐级缩短、字号与饱和度逐级放大，形成自然的心理推进与高潮。",
+      "audioTip": "三个节点分别使用音高逐级升高的 Ding / Synth Hit（C4 → E4 → G4），强化递进张力。",
+      "pairedMotionIds": [
+        "timeline-milestone",
+        "progress-bar-rank",
+        "danmaku-burst"
+      ],
+      "segments": [
+        {
+          "label": "第一层（慢铺）",
+          "sec": 2.2,
+          "energy": 0.45,
+          "color": "#38BDF8",
+          "note": "交代基础事实，建立节奏基准"
+        },
+        {
+          "label": "第二层（提速）",
+          "sec": 1.4,
+          "energy": 0.72,
+          "color": "#818CF8",
+          "note": "时长缩减 35%，信息密度升高"
+        },
+        {
+          "label": "第三层（冲刺）",
+          "sec": 0.8,
+          "energy": 0.95,
+          "color": "#F59E0B",
+          "note": "短促抛出最炸裂的数据或后果"
+        },
+        {
+          "label": "总爆发收口",
+          "sec": 1.2,
+          "energy": 1,
+          "color": "#EF4444",
+          "note": "汇总结论一锤定音"
+        }
+      ]
+    },
+    {
+      "id": "pace-jl-cut-flow",
+      "name": "J-Cut / L-Cut 声画错位丝滑流",
+      "source": "builtin",
+      "category": "转场衔接",
+      "bpm": 96,
+      "cutInterval": "音频领先/滞后画面 0.3s ~ 0.5s",
+      "idealDuration": "通用段落衔接（贯穿全片）",
+      "favorite": true,
+      "tags": [
+        "J-Cut",
+        "L-Cut",
+        "丝滑衔接",
+        "消除PPT感"
+      ],
+      "description": "拒绝“一句话配一张死板画面”的 PPT 切法：让下一场景的语音或音效提前 0.35s 响起再切画面（J-Cut），或上个画面先切而尾音延展 0.3s（L-Cut）。",
+      "audioTip": "在时间轴中将新段落配音或场景提示音提前 10~14 帧（30fps 下约 0.35~0.45s）铺进上一镜头尾部。",
+      "pairedMotionIds": [
+        "spotlight-zoom-callout",
+        "colorize-wipe-transition",
+        "vm-disney-animation-rule"
+      ],
+      "segments": [
+        {
+          "label": "镜头A 画面",
+          "sec": 1.4,
+          "energy": 0.55,
+          "color": "#60A5FA",
+          "note": "展示当前讲解主体"
+        },
+        {
+          "label": "J-Cut 声音抢跑",
+          "sec": 0.45,
+          "energy": 0.7,
+          "color": "#22D3EE",
+          "note": "下段音效/人声已提前进入，引导视觉预期"
+        },
+        {
+          "label": "镜头B 切入",
+          "sec": 1.5,
+          "energy": 0.78,
+          "color": "#A855F7",
+          "note": "画面顺滑跟进，无任何卡顿感"
+        },
+        {
+          "label": "L-Cut 余音过渡",
+          "sec": 0.45,
+          "energy": 0.5,
+          "color": "#6366F1",
+          "note": "画面先切向过渡视角，声音自然收尾"
+        }
+      ]
+    },
+    {
+      "id": "pace-breath-cut-tight",
+      "name": "零气口紧剪·每 3 秒视觉刷新",
+      "source": "builtin",
+      "category": "口播节奏",
+      "bpm": 112,
+      "cutInterval": "每 2.5s ~ 3.5s 强制视觉变化",
+      "idealDuration": "45s ~ 120s 知识干货口播",
+      "favorite": false,
+      "tags": [
+        "口播紧剪",
+        "视觉刷新",
+        "3秒法则",
+        "干货"
+      ],
+      "description": "剪除所有大于 0.12s 的呼吸停顿，严格保证屏幕上绝不超过 3.5 秒静止：通过景别 1.0→1.12 微推、重点词弹出、B-roll/动效卡轮换维持多巴胺。",
+      "audioTip": "人声保持 -14~-15 LUFS 清晰贴耳，BGM 闪避压低至 -24dB 以下；每次视觉刷新配极轻 Click/Tick 反馈音。",
+      "pairedMotionIds": [
+        "floating-kpi-cards",
+        "danmaku-burst",
+        "typewriter-terminal"
+      ],
+      "segments": [
+        {
+          "label": "口播+重点词",
+          "sec": 1.5,
+          "energy": 0.62,
+          "color": "#3B82F6",
+          "note": "正常景别 + 底部动态高亮关键词"
+        },
+        {
+          "label": "景别微推1.12x",
+          "sec": 1.2,
+          "energy": 0.74,
+          "color": "#6366F1",
+          "note": "句首无缝跳切 1.12x 强调重点"
+        },
+        {
+          "label": "图形/数据卡",
+          "sec": 1.6,
+          "energy": 0.85,
+          "color": "#10B981",
+          "note": "全屏/半屏切入动效卡片承接数据"
+        },
+        {
+          "label": "回切+小结",
+          "sec": 1.3,
+          "energy": 0.68,
+          "color": "#38BDF8",
+          "note": "回到主视角推进下一个知识点"
+        }
+      ]
+    },
+    {
+      "id": "pace-contrast-whiplash",
+      "name": "双极反差·压抑慢切 → 爽感急切",
+      "source": "builtin",
+      "category": "反转情绪",
+      "bpm": 124,
+      "cutInterval": "前半 2.2s 慢镜头 → 后半 0.6s 疾速切",
+      "idealDuration": "15~45s 痛点对比/改造前后",
+      "favorite": false,
+      "tags": [
+        "前后对比",
+        "反差",
+        "黑白转彩色",
+        "情绪拉扯"
+      ],
+      "description": "前半段刻意放慢节奏（低饱和/黑白+慢推镜+沉闷低音），把观众拉入痛点；中段一道扫光/故障瞬间切换高饱和+快鼓点+紧凑短镜，释放极强爽感。",
+      "audioTip": "前半段用无鼓点 Lo-fi/环境铺底；转折点用 0.5s 反向镲片 Reverse Cymbal 直接撞进满编鼓点副歌。",
+      "pairedMotionIds": [
+        "colorize-wipe-transition",
+        "versus-split-card",
+        "vm-colorize"
+      ],
+      "segments": [
+        {
+          "label": "压抑慢切 A",
+          "sec": 1.8,
+          "energy": 0.28,
+          "color": "#64748B",
+          "note": "黑白/低饱和 + 缓慢推进，呈现旧方案繁琐痛点"
+        },
+        {
+          "label": "压抑慢切 B",
+          "sec": 1.4,
+          "energy": 0.35,
+          "color": "#475569",
+          "note": "叠加失败/耗时数字，情绪压到最低"
+        },
+        {
+          "label": "扫光反转转场",
+          "sec": 0.45,
+          "energy": 0.9,
+          "color": "#EC4899",
+          "note": "黑白扫入高饱和色彩，反向镲片撞击"
+        },
+        {
+          "label": "高燃快切 1",
+          "sec": 0.65,
+          "energy": 0.95,
+          "color": "#10B981",
+          "note": "新方案丝滑成果快速展示"
+        },
+        {
+          "label": "高燃快切 2",
+          "sec": 0.65,
+          "energy": 1,
+          "color": "#38BDF8",
+          "note": "连续亮出效率飙升数据，爽感封顶"
+        }
+      ]
+    },
+    {
+      "id": "pace-listicle-countdown",
+      "name": "倒数榜单 / Top N 递进悬念结构",
+      "source": "builtin",
+      "category": "叙事结构",
+      "bpm": 118,
+      "cutInterval": "标号卡 0.8s + 内容 4~8s + 王炸留悬念",
+      "idealDuration": "45s ~ 90s 盘点/推荐类",
+      "favorite": false,
+      "tags": [
+        "盘点",
+        "Top3",
+        "榜单",
+        "悬念留存"
+      ],
+      "description": "开场先给 Top 1 一帧悬念预告，再按 3 → 2 → 1 推进，每项前面统一用 0.8s 刻度/数字章切分，最后一项前故意停顿 1 秒制造期待。",
+      "audioTip": "每个编号转场使用统一品牌音效（建立节奏锚点），第 1 名揭晓前叠加鼓点滚奏 Drum Roll。",
+      "pairedMotionIds": [
+        "vm-ruler-progress-render",
+        "progress-bar-rank",
+        "floating-kpi-cards"
+      ],
+      "segments": [
+        {
+          "label": "王炸剧透钩子",
+          "sec": 1,
+          "energy": 0.88,
+          "color": "#F59E0B",
+          "note": "先说第 1 名有多离谱，锁住观众看到最后"
+        },
+        {
+          "label": "TOP 3 展开",
+          "sec": 1.3,
+          "energy": 0.6,
+          "color": "#38BDF8",
+          "note": "统一刻度过场 + 简明演示"
+        },
+        {
+          "label": "TOP 2 升级",
+          "sec": 1.3,
+          "energy": 0.75,
+          "color": "#818CF8",
+          "note": "节奏稍快，对比第 3 名优势"
+        },
+        {
+          "label": "悬念蓄力",
+          "sec": 0.5,
+          "energy": 0.35,
+          "color": "#64748B",
+          "note": "短暂降噪蓄力：而第一名才是真神器…"
+        },
+        {
+          "label": "TOP 1 王炸",
+          "sec": 1.6,
+          "energy": 1,
+          "color": "#EF4444",
+          "note": "最强视觉特效 + 全数据亮灯收尾"
+        }
+      ]
+    },
+    {
+      "id": "pace-deep-explain-wave",
+      "name": "深度拆解长视频·张弛波浪节奏",
+      "source": "builtin",
+      "category": "长视频节奏",
+      "bpm": 72,
+      "cutInterval": "高能段 2s 切 / 呼吸段 6s 缓推",
+      "idealDuration": "3~8 分钟深度拆解（如经济/商业分析）",
+      "favorite": true,
+      "tags": [
+        "长视频",
+        "深度拆解",
+        "张弛有度",
+        "防疲劳"
+      ],
+      "description": "长视频不能全程 128 BPM 轰炸！以 45~60 秒为一个波浪周期：提出疑问 → 舒缓铺背景（呼吸区） → 密集图表数据连击（高潮区） → 金句总结过渡到下一章。",
+      "audioTip": "选用 64~78 BPM 无鼓点柔和毡音钢琴/氛围电钢做底，仅在章节切换和核心数据落点加轻水晶/柔和低音提示。",
+      "pairedMotionIds": [
+        "price-drop-counter",
+        "vm-remotion-candlestick",
+        "spotlight-zoom-callout"
+      ],
+      "segments": [
+        {
+          "label": "章节抛问",
+          "sec": 1,
+          "energy": 0.72,
+          "color": "#818CF8",
+          "note": "明确本章要拆解的核心矛盾"
+        },
+        {
+          "label": "呼吸铺垫区",
+          "sec": 1.8,
+          "energy": 0.38,
+          "color": "#38BDF8",
+          "note": "慢镜/时间轴缓推，让耳朵和眼睛放松吸收"
+        },
+        {
+          "label": "数据密集爆点",
+          "sec": 1.4,
+          "energy": 0.9,
+          "color": "#F59E0B",
+          "note": "K线/价格跳水/对比卡连续出击，给出硬核实证"
+        },
+        {
+          "label": "金句沉淀",
+          "sec": 1.2,
+          "energy": 0.52,
+          "color": "#10B981",
+          "note": "大字金句定格 1.5s，自然引出下一章悬念"
+        }
+      ]
+    },
+    {
+      "id": "pace-micro-montage-04s",
+      "name": "0.4 秒极速快剪蒙太奇",
+      "source": "builtin",
+      "category": "卡点节奏",
+      "bpm": 150,
+      "cutInterval": "0.35s ~ 0.45s 极速闪切 × 6~8 镜",
+      "idealDuration": "2.5~4s 视觉震慑过场",
+      "favorite": false,
+      "tags": [
+        "极速快剪",
+        "蒙太奇",
+        "案例墙",
+        "视觉冲击"
+      ],
+      "description": "在 3 秒内以 0.4s 一帧的频率连续闪过 6~8 个精选案例/页面/数据截图，不要求观众看清每个字，而是瞬间建立“体量庞大、极其硬核”的震撼感。",
+      "audioTip": "叠加高频相机快门/机械键盘/雷达滴答连击音效，最后一张定格配一声浑厚 Boom。",
+      "pairedMotionIds": [
+        "vm-remotion-3d-ticker",
+        "vm-brand-launch-video-star",
+        "vm-fisheye-motion"
+      ],
+      "segments": [
+        {
+          "label": "闪切1",
+          "sec": 0.4,
+          "energy": 0.8,
+          "color": "#6366F1",
+          "note": "主体居中对齐（视觉锚点不动，观众才不晕）"
+        },
+        {
+          "label": "闪切2",
+          "sec": 0.4,
+          "energy": 0.84,
+          "color": "#8B5CF6",
+          "note": "构图位置保持一致，换高反差画面"
+        },
+        {
+          "label": "闪切3",
+          "sec": 0.4,
+          "energy": 0.88,
+          "color": "#EC4899",
+          "note": "微幅缩放递增（1.02 → 1.05）"
+        },
+        {
+          "label": "闪切4",
+          "sec": 0.4,
+          "energy": 0.92,
+          "color": "#F59E0B",
+          "note": "加快音效密度"
+        },
+        {
+          "label": "闪切5",
+          "sec": 0.4,
+          "energy": 0.96,
+          "color": "#10B981",
+          "note": "情绪推至顶点"
+        },
+        {
+          "label": "重击定格",
+          "sec": 1.1,
+          "energy": 1,
+          "color": "#38BDF8",
+          "note": "骤停在主视觉封面/大标题，留白喘息"
+        }
+      ]
+    },
+    {
+      "id": "pace-problem-agitate-solve",
+      "name": "PAS 痛点→放大→解法（产品/工具必用）",
+      "source": "builtin",
+      "category": "叙事结构",
+      "bpm": 122,
+      "cutInterval": "前 4s 切痛点 → 中 8s 放大 → 后 15s 丝滑演示",
+      "idealDuration": "30s ~ 45s 产品/工具种草片",
+      "favorite": false,
+      "tags": [
+        "PAS模型",
+        "产品演示",
+        "AI工具",
+        "转化率"
+      ],
+      "description": "经典高转化节奏：前 4 秒戳真实痛点（聊天/报错画面）→ 放大时间或金钱损失 → 切入工具丝滑操作实录（推镜聚焦+终端打字）→ 对比结果收尾。",
+      "audioTip": "痛点段配微弱报错/叹气提示音；进入解法段音乐瞬间转明快科技感节拍，每次 UI 点击配清脆 Click。",
+      "pairedMotionIds": [
+        "chat-bubble-pop",
+        "typewriter-terminal",
+        "spotlight-zoom-callout"
+      ],
+      "segments": [
+        {
+          "label": "P · 戳痛点",
+          "sec": 1,
+          "energy": 0.78,
+          "color": "#EF4444",
+          "note": "真实吐槽气泡或翻车现场，瞬间代入"
+        },
+        {
+          "label": "A · 放大代价",
+          "sec": 1.2,
+          "energy": 0.65,
+          "color": "#F59E0B",
+          "note": "量化损失（耗时 6 小时 / 多花 500 块）"
+        },
+        {
+          "label": "S · 丝滑解法",
+          "sec": 2,
+          "energy": 0.92,
+          "color": "#10B981",
+          "note": "真实工具操作推镜聚焦 + 高速出效果"
+        },
+        {
+          "label": "结果 & CTA",
+          "sec": 1,
+          "energy": 0.85,
+          "color": "#6366F1",
+          "note": "对比前后效率，引导收藏/关注"
+        }
+      ]
+    },
+    {
+      "id": "pace-loop-seamless",
+      "name": "首尾无缝循环·拉满复播率",
+      "source": "builtin",
+      "category": "开场钩子",
+      "bpm": 120,
+      "cutInterval": "尾句半截无缝衔接头句（0ms 停顿）",
+      "idealDuration": "15s ~ 45s 高复播短视频",
+      "favorite": false,
+      "tags": [
+        "无缝循环",
+        "复播率",
+        "抖音算法",
+        "首尾呼应"
+      ],
+      "description": "抖音完播与复播加权神技：结尾台词以半句因果句收束（如「这就是为什么我说——」），立刻零缝隙跳回 0.00s 开头第一句（「千万别这么剪视频！」），音乐也在同一拍无缝回环。",
+      "audioTip": "将结尾最后一个字与开头第一个字之间的空白裁至 0ms，BGM 找 4/8 小节完整 Loop 点无缝拼接。",
+      "pairedMotionIds": [
+        "hook-kinetic-title",
+        "beat-pulse-camera",
+        "vm-perspective-illusion"
+      ],
+      "segments": [
+        {
+          "label": "开头承接句",
+          "sec": 1,
+          "energy": 0.9,
+          "color": "#EC4899",
+          "note": "例如：「千万别这样剪视频！」（刚好接住结尾半句）"
+        },
+        {
+          "label": "核心主体段",
+          "sec": 2.4,
+          "energy": 0.72,
+          "color": "#6366F1",
+          "note": "快节奏交付核心干货或案例演示"
+        },
+        {
+          "label": "结尾引子半句",
+          "sec": 0.8,
+          "energy": 0.88,
+          "color": "#F59E0B",
+          "note": "例如：「…搞懂这步，你就明白为什么——」零停顿回环至 0s！"
+        }
+      ]
+    }
+  ]
+}

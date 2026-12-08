@@ -1,0 +1,847 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-07T15:31:45+08:00",
+  "items": [
+    {
+      "id": "ref-21st-dev-react-motion-6k4k",
+      "name": "21st.dev（React / Motion 动效组件库）",
+      "url": "https://21st.dev",
+      "category": "动效灵感参考站",
+      "tags": [
+        "React组件",
+        "Framer Motion",
+        "文字动效",
+        "背景特效",
+        "开源源码"
+      ],
+      "description": "高质量 React + Tailwind + Framer Motion 动效组件注册表，汇集大量开箱即用的动态文字、流光背景、玻璃拟态卡片、Hero 视觉、微交互与粒子特效源码，支持实时预览并快速迁移到 HTML/Canvas 或 Remotion 视频。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-motionface",
+      "name": "MotionFace（猫学长）",
+      "url": "https://motionface.cc",
+      "category": "AI动效与复刻",
+      "tags": [
+        "猫学长",
+        "动效收集",
+        "Chrome插件",
+        "Remotion复刻"
+      ],
+      "description": "浙大猫学长团队打造的 AI 原生互联网动效收集与复刻平台，配 Chrome 插件一键录屏生成 Remotion 复刻提示词。",
+      "favorite": true,
+      "embeddable": false
+    },
+    {
+      "id": "ref-motionharness",
+      "name": "帧驭 MotionHarness（AI 标记 + 参数/曲线工作流）",
+      "url": "https://motionharness.top",
+      "category": "AI动效与复刻",
+      "license": "开源 CLI",
+      "tags": [
+        "AI标记",
+        "源码参数分离",
+        "Studio",
+        "关键帧",
+        "达芬奇桥接"
+      ],
+      "description": "开源 AI 动效协作工作流标杆（npm i -g @motionharness/cli）：核心理念是「源码与 document.json 参数分离、画面点选 AI 标记精修最后 10%、音乐打点与可回溯检查点」，极适合提升可控性与降低门槛。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-vibe-motion-org",
+      "name": "Vibe Motion GitHub 组织",
+      "url": "https://github.com/vibe-motion",
+      "category": "AI动效与复刻",
+      "tags": [
+        "开源",
+        "Skills",
+        "脚手架",
+        "auto-motion"
+      ],
+      "description": "猫学长 Vibe Motion 全家桶总入口：包含 skills、create-vibe-motion、auto-motion、sound 与最新交流群。",
+      "favorite": true,
+      "embeddable": false
+    },
+    {
+      "id": "ref-vibe-motion-skills",
+      "name": "vibe-motion/skills 动效技能库",
+      "url": "https://github.com/vibe-motion/skills",
+      "category": "AI动效与复刻",
+      "tags": [
+        "Agent Skills",
+        "Demo动图",
+        "开源"
+      ],
+      "description": "17+ 高质量 AI Agent 动效技能合集，含完整 GIF 演示，涵盖 Logo SVG、鱼眼推镜、品牌发布片、K线、3D 地球等。",
+      "favorite": true,
+      "embeddable": false
+    },
+    {
+      "id": "ref-mg-style-atlas",
+      "name": "MG 动画 15 种风格提示词图鉴",
+      "url": "https://github.com/sxhzju/mg-style-prompt-atlas",
+      "category": "AI动效与复刻",
+      "tags": [
+        "猫学长",
+        "MG风格",
+        "提示词",
+        "视觉方向"
+      ],
+      "description": "猫学长整理的单文件离线图鉴，收录 15 种主流 MG 动画风格的代表视觉与通用风格提示词，定调前必看。",
+      "favorite": true,
+      "embeddable": false
+    },
+    {
+      "id": "ref-remotion",
+      "name": "Remotion 官方文档 & 模板展厅",
+      "url": "https://www.remotion.dev/showcase",
+      "category": "代码视频框架",
+      "tags": [
+        "React",
+        "程序化视频",
+        "逐帧渲染",
+        "模板"
+      ],
+      "description": "最主流的 React 代码视频框架，Showcase 页面有大量数据视频、产品发布片、字幕与 3D 动效真实范例。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-jitter",
+      "name": "Jitter 动效模板库",
+      "url": "https://jitter.video/templates/",
+      "category": "动效灵感参考站",
+      "tags": [
+        "MG模板",
+        "文字动效",
+        "UI动效",
+        "产品发布"
+      ],
+      "description": "质量极高的现代商业动效模板站（文字排版、App 展示、通知弹窗、数据卡片），非常容易拆解并让 AI 复刻成代码。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-motion-dev",
+      "name": "Motion (Framer Motion) Examples",
+      "url": "https://motion.dev/examples",
+      "category": "代码视频框架",
+      "tags": [
+        "弹簧物理",
+        "微交互",
+        "布局过渡",
+        "Web动效"
+      ],
+      "description": "顶级 Web 弹簧物理与共享元素布局动画范例库，极适合参考曲线参数（stiffness/damping）和丝滑过渡。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-gsap-showcase",
+      "name": "GSAP Showcase & CodePen 合集",
+      "url": "https://gsap.com/showcase/",
+      "category": "代码视频框架",
+      "tags": [
+        "时间轴",
+        "文字拆分",
+        "滚动视差",
+        "高阶动画"
+      ],
+      "description": "前端时间轴动画标杆，SplitText、MorphSVG 与复杂非线性时间轴编排的绝佳参考。",
+      "favorite": false,
+      "embeddable": false
+    },
+    {
+      "id": "ref-codrops",
+      "name": "Codrops 创意网页与 WebGL 实验",
+      "url": "https://tympanus.net/codrops/",
+      "category": "动效灵感参考站",
+      "tags": [
+        "WebGL",
+        "Shader",
+        "转场",
+        "前沿特效"
+      ],
+      "description": "前沿前端创意视觉实验基地，每周更新 Shader 扭曲、文字动效、3D 转场等带源码的惊艳案例。",
+      "favorite": false,
+      "embeddable": false
+    },
+    {
+      "id": "ref-lottiefiles",
+      "name": "LottieFiles 矢量动效库",
+      "url": "https://lottiefiles.com/featured",
+      "category": "动效灵感参考站",
+      "tags": [
+        "图标动效",
+        "矢量",
+        "贴纸",
+        "微动效"
+      ],
+      "description": "海量轻量级矢量图标与装饰贴纸动画，适合找图标微动效灵感或直接引入 JSON 播放。",
+      "favorite": false,
+      "embeddable": false
+    },
+    {
+      "id": "ref-rive",
+      "name": "Rive Community 交互状态机动效",
+      "url": "https://rive.app/community/",
+      "category": "动效灵感参考站",
+      "tags": [
+        "角色动画",
+        "交互动效",
+        "状态机"
+      ],
+      "description": "高表现力矢量角色与精致 UI 动效社区，适合参考细节弹跳与情绪反馈。",
+      "favorite": false,
+      "embeddable": false
+    },
+    {
+      "id": "ref-60fps-design",
+      "name": "60fps.design 精选交互动效录屏",
+      "url": "https://60fps.design/",
+      "category": "动效灵感参考站",
+      "tags": [
+        "App动效",
+        "微交互",
+        "60fps",
+        "逐帧拆解"
+      ],
+      "description": "严选顶级 App 的 60fps 丝滑交互动效录屏，适合给短视频做 UI 演示、弹窗和卡片入场参考。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-easings",
+      "name": "Easings.net 缓动曲线速查",
+      "url": "https://easings.net/zh-cn",
+      "category": "物理与缓动工具",
+      "tags": [
+        "贝塞尔曲线",
+        "缓动函数",
+        "公式",
+        "动画质感"
+      ],
+      "description": "可视化对比所有经典缓动曲线（easeOutBack / easeOutExpo / easeInOutQuart），直接复制 CSS/JS 公式。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-threejs-examples",
+      "name": "Three.js 官方示例库",
+      "url": "https://threejs.org/examples/",
+      "category": "物理与缓动工具",
+      "tags": [
+        "3D",
+        "粒子",
+        "后处理",
+        "WebGL"
+      ],
+      "description": "数百个可直接运行的 3D 粒子、辉光后处理、物理材质和相机运镜源码，配合 create-vibe-motion-3d 导出视频。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-bilibili-maoxuezhang",
+      "name": "B站 · 浙大猫学长主页",
+      "url": "https://space.bilibili.com/198345535",
+      "category": "AI动效与复刻",
+      "tags": [
+        "B站UP主",
+        "教程",
+        "实战拆解",
+        "Vibe Coding"
+      ],
+      "description": "猫学长本人的 B 站频道，持续更新 AI 做动效视频的实战工作流、新 Skill 发布与满血版资源动态。",
+      "favorite": true,
+      "embeddable": false
+    },
+    {
+      "id": "ref-mixkit-sfx",
+      "name": "Mixkit Free Sound Effects（Envato 免费商用）",
+      "url": "https://mixkit.co/free-sound-effects/",
+      "category": "音效与配乐",
+      "tags": [
+        "免费商用",
+        "免署名",
+        "Whoosh",
+        "转场音效"
+      ],
+      "description": "高质量免版权转场扫风、点击、重击、打字机音效库，也是 vibe-motion/sound 的核心数据源之一。",
+      "favorite": true,
+      "embeddable": false,
+      "license": "免费商用免署名"
+    },
+    {
+      "id": "ref-wyzowl-sfx-kit",
+      "name": "Wyzowl SFX Kit（320个视频动效 CC0 开源库）",
+      "url": "https://github.com/wyzowl/sfx-kit",
+      "category": "音效与配乐",
+      "license": "CC0 免署名",
+      "tags": [
+        "开源音效",
+        "CC0",
+        "WAV",
+        "MG动效",
+        "GitHub"
+      ],
+      "description": "专为视频、MG 动效与界面设计的 320 个原创 CC0 无损 WAV 音效（含 Whoosh/Riser/Impact/Pop/UI/Data 等 28 类），带 AI 混音分贝元数据。",
+      "favorite": true,
+      "embeddable": false
+    },
+    {
+      "id": "ref-uisfx",
+      "name": "UISFX（开源 CC0 界面微交互音效）",
+      "url": "https://uisfx.com",
+      "category": "音效与配乐",
+      "license": "CC0 / MIT",
+      "tags": [
+        "开源音效",
+        "UI音效",
+        "在线试听",
+        "CC0"
+      ],
+      "description": "GitHub 980+ Star 开源界面音效库（romainsimon/uisfx），78 个语义化交互提示音，支持右侧直接在线点击试听。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-soundcn",
+      "name": "soundcn（700+ 现代交互开源音效注册表）",
+      "url": "https://www.soundcn.xyz/",
+      "category": "音效与配乐",
+      "license": "开源免费",
+      "tags": [
+        "开源音效",
+        "700+音效",
+        "shadcn风格",
+        "在线试听"
+      ],
+      "description": "GitHub 970+ Star 现代音效组件库（kapishdima/soundcn），收录 700+ 精选点击、提示、弹窗与反馈音，支持侧边内嵌即点即听。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-plinkfx",
+      "name": "PlinkFX（180个 CC0 代码化音效 + WAV 导出）",
+      "url": "https://maximilianfeix.github.io/plinkfx/",
+      "category": "音效与配乐",
+      "license": "CC0 / MIT",
+      "tags": [
+        "开源音效",
+        "Web Audio",
+        "WAV导出",
+        "CC0"
+      ],
+      "description": "180 个 CC0 游戏与界面程序化音效，支持在右侧内嵌网页直接点按试听并导出 WAV/OGG。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-sfxr-me",
+      "name": "jsfxr / sfxr.me（开源程序化音效生成器）",
+      "url": "https://sfxr.me",
+      "category": "音效与配乐",
+      "license": "MIT 开源",
+      "tags": [
+        "开源工具",
+        "合成器",
+        "8-bit",
+        "导出WAV"
+      ],
+      "description": "经典开源浏览器端音效合成器，一键随机生成金币、跳跃、激光、爆炸、点击音效并立刻导出 WAV，支持侧边内嵌实时把玩。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-vibe-motion-sound",
+      "name": "vibe-motion/sound（猫学长 AI 音效搜索 Skill）",
+      "url": "https://github.com/vibe-motion/sound",
+      "category": "音效与配乐",
+      "license": "开源",
+      "tags": [
+        "猫学长",
+        "Agent Skill",
+        "音效聚合",
+        "GitHub"
+      ],
+      "description": "猫学长开源的 AI Agent 演播室音效搜索引擎，聚合 Pixabay、Freesound、Mixkit 与 Kenney 并按人工反馈排序。",
+      "favorite": true,
+      "embeddable": false
+    },
+    {
+      "id": "ref-pixabay-sfx",
+      "name": "Pixabay Sound Effects（全球最大免费商用音效）",
+      "url": "https://pixabay.com/sound-effects/",
+      "category": "音效与配乐",
+      "license": "免费商用免署名",
+      "tags": [
+        "免费商用",
+        "免署名",
+        "海量素材",
+        "短视频必备"
+      ],
+      "description": "完全免费可商用且无需署名的庞大音效库，涵盖转场 Whoosh、电影重击、UI 提示、喜剧搞笑与环境白噪音。",
+      "favorite": true,
+      "embeddable": false
+    },
+    {
+      "id": "ref-freesound",
+      "name": "Freesound.org（全球最大开源共享音效社区）",
+      "url": "https://freesound.org",
+      "category": "音效与配乐",
+      "license": "CC0 / CC-BY",
+      "tags": [
+        "开源社区",
+        "实录音效",
+        "CC0筛选",
+        "数十万素材"
+      ],
+      "description": "由巴塞罗那庞培法布拉大学维护的全球最大开源音效社区，支持按 Creative Commons 0 (CC0) 筛选免费商用原声。",
+      "favorite": true,
+      "embeddable": false
+    },
+    {
+      "id": "ref-kenney-audio",
+      "name": "Kenney Audio Assets（CC0 开源免费音频包）",
+      "url": "https://kenney.nl/assets/category:Audio",
+      "category": "音效与配乐",
+      "license": "CC0 免署名",
+      "tags": [
+        "CC0",
+        "打包下载",
+        "UI音效",
+        "科幻游戏"
+      ],
+      "description": "顶级开源 CC0 免费素材作者 Kenney 整理的界面点击、科幻特效、打击与数字提示音打包合集，无版权顾虑。",
+      "favorite": true,
+      "embeddable": false
+    },
+    {
+      "id": "ref-bbc-sfx",
+      "name": "BBC Sound Effects（33,000+ 广播级实录音效）",
+      "url": "https://sound-effects.bbcrewind.co.uk",
+      "category": "音效与配乐",
+      "license": "个人/研究免费",
+      "tags": [
+        "广播级",
+        "实录环境音",
+        "33000+条",
+        "在线试听"
+      ],
+      "description": "BBC 公开的 3.3 万条珍贵广播级环境音、交通、人群与自然声场宝库，支持侧边内嵌直接搜索试听。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-vjshi-sfx",
+      "name": "光厂音效 VJshi（国内中文短视频音效库）",
+      "url": "https://www.vjshi.com/sound-effects",
+      "category": "音效与配乐",
+      "license": "含免费商用专区",
+      "tags": [
+        "国内站点",
+        "中文检索",
+        "抖音热点",
+        "生活拟音"
+      ],
+      "description": "国内创作者友好的中文音效站，含大量本土化综艺搞笑、生活拟音、快节奏转场与免费商用筛选区。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-zapsplat",
+      "name": "ZapSplat（10万+ 专业影视后期音效站）",
+      "url": "https://www.zapsplat.com",
+      "category": "音效与配乐",
+      "license": "免费需署名",
+      "tags": [
+        "影视后期",
+        "10万+音效",
+        "分类极细"
+      ],
+      "description": "专业级影视与短视频音效网站，分类覆盖转场、卡通、科技、枪械与环境，免费账号注明来源即可商用。",
+      "favorite": false,
+      "embeddable": false
+    },
+    {
+      "id": "ref-opengameart-audio",
+      "name": "OpenGameArt Audio（CC0/CC-BY 开源音效）",
+      "url": "https://opengameart.org/art-search-advanced?field_art_type_tid%5B%5D=13",
+      "category": "音效与配乐",
+      "license": "CC0 / CC-BY",
+      "tags": [
+        "开源音效",
+        "游戏特效",
+        "CC0筛选"
+      ],
+      "description": "老牌开源游戏与多媒体社区音频专区，支持按 CC0 协议筛选大量打击、魔法、UI 与像素音效。",
+      "favorite": false,
+      "embeddable": false
+    },
+    {
+      "id": "ref-elevenlabs-sfx",
+      "name": "ElevenLabs Sound Effects（AI 文字生成定制音效）",
+      "url": "https://elevenlabs.io/sound-effects",
+      "category": "音效与配乐",
+      "license": "免费额度可用",
+      "tags": [
+        "AI生成音效",
+        "文字转音效",
+        "定制拟音"
+      ],
+      "description": "找不到现成音效时的终极方案：直接输入英文/中文描述，一键生成电影级定制拟音与转场音效。",
+      "favorite": false,
+      "embeddable": false
+    },
+    {
+      "id": "ref-ui-shadcn",
+      "name": "shadcn/ui（现代极简 UI 组件标准）",
+      "url": "https://ui.shadcn.com",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "开源UI",
+        "极简",
+        "Tailwind",
+        "React",
+        "源码直拷"
+      ],
+      "description": "现代极简 SaaS / Linear / Vercel 风格组件标准底座，源码清晰干净，最适合作为视频卡片、表格、弹窗与徽章的 UI 范本。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-tweakcn",
+      "name": "tweakcn（开源可视化换肤与 Token 工厂）",
+      "url": "https://tweakcn.com",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "主题换肤",
+        "Design Token",
+        "Vercel",
+        "Cyberpunk",
+        "一键导出CSS"
+      ],
+      "description": "最火开源可视化主题调色站：内置 Vercel、Claude、Catppuccin、Cyberpunk、Retro、Neo-Brutalism 等 30+ 套完整配色/圆角/字体 Token，支持侧边实时预览换肤。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-aceternity",
+      "name": "Aceternity UI（3D 卡片/Bento/极光动效组件）",
+      "url": "https://ui.aceternity.com/components",
+      "category": "UI组件与风格",
+      "license": "开源免费",
+      "tags": [
+        "3D卡片",
+        "Bento",
+        "极光",
+        "暗黑高级",
+        "React"
+      ],
+      "description": "视觉冲击力顶级的前端 UI 组件库：3D 悬浮卡、流光 Bento 网格、光束背景、时间轴与卡片叠层，直接借鉴源码即可大幅拉高视频 UI 质感。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-magicui",
+      "name": "Magic UI（产品发布片级动态 UI 组件库）",
+      "url": "https://magicui.design/docs/components",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "开源UI",
+        "边框扫光",
+        "数字滚动",
+        "通知列表",
+        "Bento"
+      ],
+      "description": "专为 Design Engineer 打造的动态 UI 组件库（Border Beam、Animated List、Number Ticker、Bento Grid、Marquee），与视频动效天生绝配。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-reactbits",
+      "name": "React Bits（100+ 动效排版与交互背景 UI）",
+      "url": "https://reactbits.dev",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "开源UI",
+        "动态文字",
+        "玻璃卡片",
+        "交互背景"
+      ],
+      "description": "超全开源视觉与排版组件展厅，涵盖百余种文字动效、磨砂玻璃卡、磁吸按钮与 Shader 背景，带在线参数滑块预览。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-origin",
+      "name": "Origin UI / coss（精细应用微组件库）",
+      "url": "https://coss.com/origin",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "开源UI",
+        "微UI",
+        "弹窗",
+        "徽章",
+        "表单卡片"
+      ],
+      "description": "数百个打磨到像素级的现代应用小组件（徽章、Toast 通知、开关、步骤条、数据卡），专治视频里细节 UI 粗糙问题。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-kokonut",
+      "name": "Kokonut UI（Apple/Linear 质感卡片与 AI UI）",
+      "url": "https://kokonutui.com/",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "开源UI",
+        "极简高级",
+        "AI对话UI",
+        "卡片质感"
+      ],
+      "description": "极精致的 Apple / Linear 风格组件集合：AI 输入框、丝滑展开卡片、状态胶囊与暗夜极简控件，直接复用到科技/效率视频极出片。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-cult",
+      "name": "Cult UI（暗夜科技与前沿交互组件）",
+      "url": "https://www.cult-ui.com",
+      "category": "UI组件与风格",
+      "license": "开源免费",
+      "tags": [
+        "开源UI",
+        "暗夜科技",
+        "AI组件",
+        "微交互"
+      ],
+      "description": "面向前沿设计工程师的暗夜系开源 React 组件，包含质感折叠卡、纹理背景、动态岛样式与高阶交互模块。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-animate",
+      "name": "Animate UI（shadcn + Motion 精细微动效 UI）",
+      "url": "https://animate-ui.com/",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "开源UI",
+        "微动效",
+        "shadcn",
+        "Framer Motion"
+      ],
+      "description": "为 shadcn 组件注入细腻物理动效的开源库，适合同时参考干净 UI 结构与克制入场动画。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-kibo",
+      "name": "Kibo UI（复杂信息架构与对比视图组件）",
+      "url": "https://www.kibo-ui.com",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "开源UI",
+        "看板",
+        "时间轴",
+        "代码块",
+        "对比视图"
+      ],
+      "description": "扩展 shadcn 的高阶应用 UI 集合（时间轴、代码高亮对比、状态标签、甘特/看板），适合干货拆解类视频信息呈现。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-neobrutalism",
+      "name": "NeoBrutalism UI（新粗野波普 / 像素硬边组件库）",
+      "url": "https://www.neobrutalism.dev",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "开源UI",
+        "新粗野主义",
+        "硬阴影",
+        "撞色",
+        "复古波普"
+      ],
+      "description": "粗黑描边 + 零模糊实心偏移阴影 + 高饱和撞色的全套开源组件，既适合抖音强冲击钩子，也极适合像素/复古风格参考。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-tremor",
+      "name": "Tremor（高级数据图表与财经仪表盘 UI）",
+      "url": "https://www.tremor.so/",
+      "category": "UI组件与风格",
+      "license": "Apache 2.0",
+      "tags": [
+        "开源UI",
+        "数据图表",
+        "仪表盘",
+        "KPI卡片",
+        "财经"
+      ],
+      "description": "专为数据可视化设计的极简高级图表库（柱状图、折线图、进度条、KPI 对比卡），彻底解决视频里数据图表显土的问题。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-heroui",
+      "name": "HeroUI（苹果级圆润毛玻璃现代 UI）",
+      "url": "https://heroui.com/",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "开源UI",
+        "毛玻璃",
+        "苹果风",
+        "圆润层次"
+      ],
+      "description": "拥有极佳阴影层次、圆角比例与毛玻璃悬浮感的开源 React UI 库，适合极简白与多巴胺果冻风参考。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-daisyui-themes",
+      "name": "daisyUI Themes（35+ 套纯 CSS 风格皮肤预览）",
+      "url": "https://daisyui.com/docs/themes/",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "主题皮肤",
+        "Cyberpunk",
+        "Retro",
+        "Luxury",
+        "一键切色"
+      ],
+      "description": "35+ 套风格鲜明的纯 CSS 语义主题实时对比展板（Cyberpunk / Retro / Synthwave / Luxury / Pastel / Nord 等），定调配色秒选。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-radix-playground",
+      "name": "Radix Themes Playground（严谨色阶与毛玻璃调参器）",
+      "url": "https://www.radix-ui.com/themes/playground",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "Design Token",
+        "色阶",
+        "圆角比例",
+        "毛玻璃"
+      ],
+      "description": "实时调节主色、中性灰倾向、圆角档位与半透明面板效果的专业设计系统实验场，极简风配色教科书。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-bentogrids",
+      "name": "BentoGrids（苹果风便当盒卡片排版精选）",
+      "url": "https://bentogrids.com",
+      "category": "UI组件与风格",
+      "license": "免费浏览",
+      "tags": [
+        "Bento",
+        "排版灵感",
+        "极简卡片",
+        "苹果风"
+      ],
+      "description": "专门收集全球最美 Bento 便当盒信息卡片排版的免费画廊，短视频多要点总结与核心特性展示必逛。",
+      "favorite": true,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-saasui",
+      "name": "SaaSUI（真实顶级产品界面截图库）",
+      "url": "https://www.saasui.design/",
+      "category": "UI组件与风格",
+      "license": "免费浏览",
+      "tags": [
+        "真实UI",
+        "仪表盘",
+        "价格卡片",
+        "界面灵感"
+      ],
+      "description": "按仪表盘、卡片、价格对比、弹窗等真实产品页面分类的高质感 UI 截图画廊，直接给视频画 UI 提供真实参照。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-refero",
+      "name": "Refero（大厂真实网页与 App 模式检索）",
+      "url": "https://refero.design",
+      "category": "UI组件与风格",
+      "license": "免费浏览",
+      "tags": [
+        "大厂UI",
+        "界面模式",
+        "网页设计",
+        "App参考"
+      ],
+      "description": "支持按具体组件和页面模式检索真实大厂网页与 App 界面截图，找干净专业的界面布局极快。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-component-gallery",
+      "name": "Component Gallery（全球顶级设计系统横评字典）",
+      "url": "https://component.gallery",
+      "category": "UI组件与风格",
+      "license": "开源免费",
+      "tags": [
+        "设计系统",
+        "Apple",
+        "Linear",
+        "Stripe",
+        "组件规范"
+      ],
+      "description": "汇集 Apple、Stripe、Vercel、Shopify 等数十套顶级设计系统的组件规范横评，对比学习大厂 UI 细节。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-recent-godly",
+      "name": "Recent.design / 原 Godly（前卫网页视觉与排版）",
+      "url": "https://recent.design/?ref=godly",
+      "category": "UI组件与风格",
+      "license": "免费浏览",
+      "tags": [
+        "前卫视觉",
+        "排版",
+        "玻璃拟态",
+        "杂志感"
+      ],
+      "description": "精选全球最具设计感的前卫网页视觉、实验排版与光影质感案例，打破平庸模板感。",
+      "favorite": false,
+      "embeddable": true
+    },
+    {
+      "id": "ref-ui-uiverse",
+      "name": "Uiverse（数千个社区开源纯 CSS 创意微组件）",
+      "url": "https://uiverse.io/elements",
+      "category": "UI组件与风格",
+      "license": "MIT 开源",
+      "tags": [
+        "纯CSS",
+        "创意按钮",
+        "卡片",
+        "开源源码",
+        "社区"
+      ],
+      "description": "全球最大开源纯 CSS/Tailwind 微组件社区，数千个特色发光按钮、开关、卡片与复古像素元素可直接复制代码。",
+      "favorite": true,
+      "embeddable": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "display_name": "素材库常驻独立窗口",
+  "description": "伴随 Antigravity 启动自动运行本地素材库服务（127.0.0.1:43921）并弹出无边框独立桌面窗口，与右侧素材库面板实时共用同一份动效、剪辑节奏与音效数据。",
+  "command": "node",
+  "args": [
+    "window-sidecar.mjs",
+    "--port=43921"
+  ],
+  "restart_policy": "on-failure"
+}

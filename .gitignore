@@ -1,0 +1,37 @@
+# Dependencies & build outputs
+node_modules/
+studio-core/dist/
+plugin-motion-library/dist/
+
+# Studio runtime caches, exported renders & generated audio
+videos/*/.studio/
+videos/*/out/
+videos/*/exports/
+videos/*/audio/*.mp3
+videos/*/audio/*.wav
+videos/*/audio/*.m4a
+
+# Cloned third-party open-source repos & fetched heavy media packs
+assets/local-library/
+assets/local-library.json
+assets/style-previews/*.jpg
+assets/style-previews/*.png
+!assets/style-previews/ui-art-hongren-huangshan.jpg
+assets/sfx/*.wav
+!assets/sfx/click-button-firm.wav
+!assets/sfx/click-button-soft.wav
+!assets/sfx/data-bar-grow.wav
+!assets/sfx/impact-deep-firm.wav
+!assets/sfx/impact-deep-soft.wav
+!assets/sfx/money-card-tap.wav
+!assets/sfx/pop-large-bubble.wav
+!assets/sfx/pop-medium-bubble.wav
+!assets/sfx/whoosh-fast-hard.wav
+!assets/sfx/whoosh-fast-soft.wav
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local

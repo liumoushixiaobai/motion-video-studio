@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "motion_library": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/src/server.mjs"
+      ]
+    }
+  }
+}

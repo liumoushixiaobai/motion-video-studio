@@ -1,0 +1,925 @@
+{
+  "version": "1.2.0",
+  "updatedAt": "2026-12-08T20:56:00+08:00",
+  "sceneCount": 30,
+  "backdropCount": 7,
+  "scenes": [
+    {
+      "type": "hero-kinetic-title",
+      "name": "动能大字开场",
+      "category": "hook",
+      "categoryLabel": "开场钩子",
+      "sourceLib": "magicui + Apple Keynote · 60fps",
+      "description": "阶梯弹入大标题 + 高亮关键词 + 极简进度横线 + 毛玻璃副标卡片，3秒定调全片质感。",
+      "tags": ["开场", "大字", "极简", "钩子"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "eyebrow": "DEEP FLOW OS · 2026",
+        "lines": ["每天 240 次弹窗", "正在偷走你的深度心流"],
+        "highlightWord": "深度心流",
+        "subtitle": "不是你不够自律，而是你的注意力被设计成了碎片",
+        "footerTag": "01 / 注意力重启实验"
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "lines", "label": "主标题行 (JSON数组)", "type": "json" },
+        { "key": "highlightWord", "label": "高亮关键词", "type": "text" },
+        { "key": "subtitle", "label": "副标题说明", "type": "textarea" },
+        { "key": "footerTag", "label": "右上角编号", "type": "text" }
+      ]
+    },
+    {
+      "type": "hook-question-pop",
+      "name": "冲突灵魂发问",
+      "category": "hook",
+      "categoryLabel": "开场钩子",
+      "sourceLib": "animate-ui + shadcn · 60fps",
+      "description": "巨型问号水印背景 + 马克笔划重点核心问题 + 连续弹出的痛点胶囊，高完播率开场利器。",
+      "tags": ["钩子", "痛点", "提问", "马克笔"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "eyebrow": "灵魂发问",
+        "question": "为什么越努力看手机，晚上越觉得今天什么都没干？",
+        "emphasis": "什么都没干",
+        "pills": ["刷完 2 小时失忆", "刚打开工作就切微信", "深夜报复性熬夜"],
+        "answerTeaser": "真相藏在大脑「任务切换税」里 →"
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "question", "label": "核心发问文案", "type": "textarea" },
+        { "key": "emphasis", "label": "划线强调词", "type": "text" },
+        { "key": "pills", "label": "痛点胶囊列表", "type": "json" },
+        { "key": "answerTeaser", "label": "底部引导钩子", "type": "text" }
+      ]
+    },
+    {
+      "type": "hook-lockscreen-flood",
+      "name": "锁屏弹窗轰炸",
+      "category": "hook",
+      "categoryLabel": "开场钩子",
+      "sourceLib": "iOS 26 Liquid Glass · 60fps",
+      "description": "拟真苹果锁屏时钟 + 高频瀑布流通知轰炸 + 实时跳涨的红点拦截计数，瞬间引发强共鸣。",
+      "tags": ["锁屏", "通知", "苹果", "共鸣"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "clockTime": "09:41",
+        "dateLabel": "星期二 · 12月8日",
+        "alertCount": 240,
+        "caption": "平均每 3.5 分钟被打断一次",
+        "notifications": [
+          { "app": "工作群", "time": "刚刚", "title": "@所有人 急！方案再改一版", "body": "老板刚发了 6 条 59 秒语音...", "color": "#34C759" },
+          { "app": "热点推送", "time": "1分钟前", "title": "突发！全网热议这件小事", "body": "点击查看 10 万+ 实时评论", "color": "#FF3B30" },
+          { "app": "邮件提醒", "time": "2分钟前", "title": "未读回执 (38)", "body": "您有 14 项待审批与抄送事项", "color": "#0071E3" },
+          { "app": "日历", "time": "3分钟前", "title": "临时对齐会 · 5分钟后开始", "body": "会议室 B3 · 参会人 12 位", "color": "#FF9500" }
+        ]
+      },
+      "fields": [
+        { "key": "clockTime", "label": "锁屏时间", "type": "text" },
+        { "key": "dateLabel", "label": "日期文字", "type": "text" },
+        { "key": "alertCount", "label": "累计通知数字", "type": "number" },
+        { "key": "caption", "label": "底部总结语", "type": "text" },
+        { "key": "notifications", "label": "通知列表 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "hook-apple-titanium",
+      "name": "苹果钛金属芯片揭晓",
+      "category": "hook",
+      "categoryLabel": "开场钩子",
+      "sourceLib": "Apple Silicon + magicui · 60fps",
+      "description": "拉丝钛金属方标 + 动态扫光反光带 + 金属渐变主标题 + 底部三联硬核参数卡，发布会高光时刻。",
+      "tags": ["发布会", "苹果", "高潮", "芯片"],
+      "defaultThemeRole": "accent",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "kicker": "INTRODUCING",
+        "chipLabel": "FLOW M4",
+        "headline": "极简心流引擎",
+        "subline": "把世界静音，只保留真正重要的一件事",
+        "specs": [
+          { "label": "深度专注", "value": "3.2×" },
+          { "label": "干扰拦截", "value": "99.4%" },
+          { "label": "重启耗时", "value": "3 秒" }
+        ]
+      },
+      "fields": [
+        { "key": "kicker", "label": "芯片上标", "type": "text" },
+        { "key": "chipLabel", "label": "芯片型号字样", "type": "text" },
+        { "key": "headline", "label": "金属主标题", "type": "text" },
+        { "key": "subline", "label": "发布会副标题", "type": "textarea" },
+        { "key": "specs", "label": "底部参数卡 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "hook-warning-tape",
+      "name": "高危警戒封锁带",
+      "category": "hook",
+      "categoryLabel": "开场钩子",
+      "sourceLib": "neobrutalism-ui · 60fps",
+      "description": "上下双向无限滚动黄黑警戒带 + 砸落微震警告卡片 + 红色危急进度条，强冲击反常识切入。",
+      "tags": ["警告", "粗野波普", "冲击", "反转"],
+      "defaultThemeRole": "accent",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "tapeText": "ATTENTION ALERT · 停止内耗 · FOCUS BREACH · ",
+        "alertBadge": "⚠️ 高危警告",
+        "headline": "别再用“伪勤奋”消耗自己",
+        "detail": "每次切换窗口，大脑平均需要 23 分钟才能重新进入深度思考",
+        "severityPct": 92
+      },
+      "fields": [
+        { "key": "tapeText", "label": "警戒带滚动文字", "type": "text" },
+        { "key": "alertBadge", "label": "红色警示徽章", "type": "text" },
+        { "key": "headline", "label": "主警告标题", "type": "text" },
+        { "key": "detail", "label": "补充论据说明", "type": "textarea" },
+        { "key": "severityPct", "label": "危险度百分比", "type": "number", "min": 10, "max": 100 }
+      ]
+    },
+    {
+      "type": "ui-bento-metrics",
+      "name": "苹果 Bento 指标网格",
+      "category": "card",
+      "categoryLabel": "卡片拆解",
+      "sourceLib": "shadcn + tweakcn · 60fps",
+      "description": "经典 2×2+宽幅主卡 Bento 网格，内置动态滚动数字与流光描边，信息密度高且极其耐看。",
+      "tags": ["Bento", "指标", "极简", "网格"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "BENTO METRICS",
+        "title": "心流模式开启后的 4 项关键变化",
+        "items": [
+          { "label": "深度专注连续时长", "value": 142, "suffix": "min", "delta": "+215%", "note": "单日进入心流 2.4 次", "span": 2 },
+          { "label": "无效弹窗拦截", "value": 240, "suffix": "次", "delta": "100%", "note": "自动折叠非紧急消息", "span": 1 },
+          { "label": "任务切换损耗", "value": 12, "suffix": "%", "delta": "-78%", "note": "大幅减少认知残影", "span": 1 },
+          { "label": "晚间精力留存", "value": 86, "suffix": "分", "delta": "+41%", "note": "告别下班后的大脑掏空感", "span": 2 }
+        ]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部英文标", "type": "text" },
+        { "key": "title", "label": "网格总标题", "type": "text" },
+        { "key": "items", "label": "Bento 卡片项 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "ui-compare-vs",
+      "name": "双极反差 VS 对比卡",
+      "category": "card",
+      "categoryLabel": "卡片拆解",
+      "sourceLib": "shadcn + magicui · 60fps",
+      "description": "红叉痛点卡与流光胜出卡上下/左右对撞 + 中央弹性 VS 徽章，直观拉开方案差距。",
+      "tags": ["对比", "VS", "反差", "拆解"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "CONTRAST",
+        "title": "同样 8 小时，差距在哪里？",
+        "leftTitle": "碎片化响应模式",
+        "leftBadge": "传统习惯",
+        "leftPoints": ["通知常开，随时秒回群消息", "任务切换 40+ 次，毫无沉淀", "下班极度疲惫但核心事没做"],
+        "rightTitle": "苹果极简心流协议",
+        "rightBadge": "深度心流",
+        "rightPoints": ["90 分钟免打扰窗 + 批量处理", "单屏单焦点，只保留当前目标", "3 小时完成全天高价值产出"]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "title", "label": "对比标题", "type": "text" },
+        { "key": "leftTitle", "label": "旧方案标题", "type": "text" },
+        { "key": "leftBadge", "label": "旧方案徽章", "type": "text" },
+        { "key": "leftPoints", "label": "旧方案痛点 (JSON)", "type": "json" },
+        { "key": "rightTitle", "label": "新方案标题", "type": "text" },
+        { "key": "rightBadge", "label": "新方案徽章", "type": "text" },
+        { "key": "rightPoints", "label": "新方案优势 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "ui-step-timeline",
+      "name": "步骤演进时间轴",
+      "category": "card",
+      "categoryLabel": "卡片拆解",
+      "sourceLib": "origin-ui + animate-ui · 60fps",
+      "description": "发光纵向进度轨逐级下行，依次点亮编号节点并滑入执行步骤卡，方法论拆解必备。",
+      "tags": ["步骤", "方法论", "时间轴", "拆解"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "PLAYBOOK",
+        "title": "三步重启大脑极简心流",
+        "steps": [
+          { "num": "01", "title": "一键隔离通知源", "desc": "仅保留 3 位紧急联系人白名单，其余全部静默收纳", "tag": "00:10" },
+          { "num": "02", "title": "锁定单一高价值目标", "desc": "全屏只展示当前 1 张任务卡，清空桌面与多余标签页", "tag": "00:30" },
+          { "num": "03", "title": "90 分钟节拍冲刺", "desc": "配合纯器乐 120 BPM 稳定心率，结束后再集中回复消息", "tag": "90 MIN" }
+        ]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "title", "label": "时间轴主标题", "type": "text" },
+        { "key": "steps", "label": "步骤列表 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "ui-spotlight-list",
+      "name": "聚光命令面板清单",
+      "category": "card",
+      "categoryLabel": "卡片拆解",
+      "sourceLib": "Raycast + shadcn · 60fps",
+      "description": "仿 Raycast ⌘K 命令面板，高亮聚焦条按节拍逐行扫描并点亮右侧快捷键徽章。",
+      "tags": ["命令面板", "清单", "效率工具", "聚光"],
+      "defaultThemeRole": "accent",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "COMMAND PALETTE",
+        "title": "高效创作者的 4 个高频捷径",
+        "items": [
+          { "title": "开启深度免打扰", "subtitle": "自动屏蔽社交红点与横幅推送", "shortcut": "⌘ ⇧ F" },
+          { "title": "一键对齐节奏节拍", "subtitle": "按 BPM 自动吸附分镜与转场音效", "shortcut": "⌘ B" },
+          { "title": "画布 AI 精准微调", "subtitle": "点选元素直接下发局部修改指令", "shortcut": "M" },
+          { "title": "60fps 无损母版导出", "subtitle": "直出 H.264 成片与剪映分轨包", "shortcut": "⌘ E" }
+        ]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "title", "label": "清单标题", "type": "text" },
+        { "key": "items", "label": "清单项 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "ui-floating-dock",
+      "name": "macOS 液态悬浮 Dock",
+      "category": "card",
+      "categoryLabel": "卡片拆解",
+      "sourceLib": "magicui Dock + macOS · 60fps",
+      "description": "底部苹果 Dock 图标按波浪顺序平滑放大弹起，同步联动上方高光模块展示卡。",
+      "tags": ["Dock", "苹果", "工具栈", "轮播"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "ECOSYSTEM DOCK",
+        "title": "一套极简工具栈，覆盖全链路",
+        "apps": [
+          { "icon": "✦", "label": "灵感", "headline": "文案智能拆镜", "metric": "15秒生成结构", "color": "#0071E3" },
+          { "icon": "◈", "label": "风格", "headline": "风格色板锁死", "metric": "全片零违和感", "color": "#6366F1" },
+          { "icon": "♪", "label": "节拍", "headline": "BPM 鼓点吸拍", "metric": "误差 < 16ms", "color": "#34C759" },
+          { "icon": "◎", "label": "微调", "headline": "画布 AI 点选", "metric": "指哪改哪不返工", "color": "#FF9500" },
+          { "icon": "▶", "label": "母版", "headline": "60fps 帧级直出", "metric": "无闪帧不掉帧", "color": "#FF3B30" }
+        ]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "title", "label": "展示标题", "type": "text" },
+        { "key": "apps", "label": "Dock 应用列表 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "ui-code-terminal",
+      "name": "极客终端命令行",
+      "category": "card",
+      "categoryLabel": "卡片拆解",
+      "sourceLib": "magicui Terminal + Vercel · 60fps",
+      "description": "macOS 红黄绿窗口 + 确定性逐字敲击命令光标 + 顺序弹出的执行日志与绿色成功徽章。",
+      "tags": ["终端", "代码", "极客", "AI工具"],
+      "defaultThemeRole": "accent",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "windowTitle": "vstudio — 60fps deterministic pipeline",
+        "command": "vstudio render ./示例_苹果极简心流重启 --fps 60",
+        "outputLines": [
+          { "text": "✓ Style Kit locked: kit-minimal-duo (Apple White + Dark Aurora)", "tone": "muted" },
+          { "text": "✓ Compiled 8 scenes · 38 beats @ 120 BPM · 19.00s exact", "tone": "muted" },
+          { "text": "✓ Synced 18 SFX stems + ODESZA BGM @ 48kHz stereo", "tone": "accent" },
+          { "text": "★ Exported 1,140 crisp frames · 0 dropped · Ready!", "tone": "success" }
+        ],
+        "footerBadge": "ZERO FLICKER · FRAME EXACT"
+      },
+      "fields": [
+        { "key": "windowTitle", "label": "窗口标题", "type": "text" },
+        { "key": "command", "label": "输入命令行", "type": "text" },
+        { "key": "outputLines", "label": "终端输出行 (JSON)", "type": "json" },
+        { "key": "footerBadge", "label": "底部状态徽章", "type": "text" }
+      ]
+    },
+    {
+      "type": "ui-editorial-quote",
+      "name": "杂志报刊金句卡",
+      "category": "card",
+      "categoryLabel": "卡片拆解",
+      "sourceLib": "Editorial Print + tweakcn · 60fps",
+      "description": "大号衬线引号 + 荧光马克笔扫光金句 + 底部极细分隔线与署名，极具高级人文质感。",
+      "tags": ["金句", "报刊", "引言", "质感"],
+      "defaultThemeRole": "secondary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "issueTag": "EDITORIAL · ISSUE 04",
+        "quote": "真正的极简不是减少功能，而是把所有噪音清空，让唯一重要的事拥有全部光亮。",
+        "highlightPhrase": "让唯一重要的事拥有全部光亮",
+        "author": "深度心流观察笔记",
+        "role": "APPLE DESIGN PHILOSOPHY"
+      },
+      "fields": [
+        { "key": "issueTag", "label": "期刊编号", "type": "text" },
+        { "key": "quote", "label": "金句正文", "type": "textarea" },
+        { "key": "highlightPhrase", "label": "马克笔高亮短语", "type": "text" },
+        { "key": "author", "label": "作者/出处", "type": "text" },
+        { "key": "role", "label": "英文副标", "type": "text" }
+      ]
+    },
+    {
+      "type": "ui-glass-feature-stack",
+      "name": "3D 液态玻璃叠卡",
+      "category": "card",
+      "categoryLabel": "卡片拆解",
+      "sourceLib": "Apple Liquid Glass + cult-ui · 60fps",
+      "description": "带 3D 俯仰景深的 3 张苹果磨砂玻璃卡片逐层展开，末张核心卡自带流光边框与节拍脉动。",
+      "tags": ["3D卡片", "毛玻璃", "要点", "苹果"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "LIQUID GLASS STACK",
+        "title": "三大核心模块协同运转",
+        "cards": [
+          { "num": "01", "title": "极简白银视觉体系", "desc": "全屏苹果毛玻璃留白，降低视觉认知噪音", "badge": "PRIMARY" },
+          { "num": "02", "title": "暗夜极光高潮反转", "desc": "关键数据与转折镜头切入深邃极光，强抓完播", "badge": "ACCENT" },
+          { "num": "03", "title": "节拍驱动声画一体", "desc": "每一张卡片入场与 SFX 音效精确踩准 BPM", "badge": "60FPS" }
+        ]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "title", "label": "叠卡总标题", "type": "text" },
+        { "key": "cards", "label": "玻璃卡片列表 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "data-big-counter",
+      "name": "巨型跳涨核心数字",
+      "category": "data",
+      "categoryLabel": "数据图表",
+      "sourceLib": "animate-ui + tremor · 60fps",
+      "description": "单屏聚焦 172px 等宽巨型滚动数字 + 涨跌对比胶囊 + 结论解读，瞬间锚定观众记忆点。",
+      "tags": ["数字", "KPI", "大字", "震慑"],
+      "defaultThemeRole": "accent",
+      "defaultBackdrop": "spectrum-pulse-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "eyebrow": "KEY METRIC",
+        "label": "单日平均被迫打断次数",
+        "from": 0,
+        "to": 240,
+        "decimals": 0,
+        "prefix": "",
+        "suffix": "次",
+        "delta": "+340% 对比十年前",
+        "caption": "每次被打断后，大脑需要 23 分钟恢复到原本的专注深度"
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "label", "label": "指标名称", "type": "text" },
+        { "key": "from", "label": "起始数值", "type": "number" },
+        { "key": "to", "label": "目标数值", "type": "number" },
+        { "key": "prefix", "label": "前缀符号", "type": "text" },
+        { "key": "suffix", "label": "后缀单位", "type": "text" },
+        { "key": "delta", "label": "增幅/对比胶囊", "type": "text" },
+        { "key": "caption", "label": "底部洞察解读", "type": "textarea" }
+      ]
+    },
+    {
+      "type": "data-bar-chart",
+      "name": "动态柱状对比图",
+      "category": "data",
+      "categoryLabel": "数据图表",
+      "sourceLib": "tremor · 零闪帧 60fps",
+      "description": "Tremor 极简风格柱状图，各柱按阶梯弹性拉升，胜出柱体发光并实时滚动顶部数值。",
+      "tags": ["柱状图", "数据", "Tremor", "对比"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "TREMOR ANALYTICS",
+        "title": "开启极简心流前后 · 日均有效产出",
+        "unit": "h",
+        "bars": [
+          { "label": "全开通知", "value": 1.4 },
+          { "label": "静音模式", "value": 2.6 },
+          { "label": "番茄钟", "value": 3.8 },
+          { "label": "心流协议", "value": 6.4, "highlight": true }
+        ],
+        "footnote": "数据来源：30 天真实专注追踪样本均值"
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "title", "label": "图表标题", "type": "text" },
+        { "key": "unit", "label": "数值单位", "type": "text" },
+        { "key": "bars", "label": "柱体数据 (JSON)", "type": "json" },
+        { "key": "footnote", "label": "数据来源脚注", "type": "text" }
+      ]
+    },
+    {
+      "type": "data-radial-gauge",
+      "name": "苹果双环圆弧仪表",
+      "category": "data",
+      "categoryLabel": "数据图表",
+      "sourceLib": "Apple Fitness + tremor · 60fps",
+      "description": "双层同心 SVG 精密圆环平滑扫满目标百分比，中央滚动百分比数字 + 底部三联分项指标。",
+      "tags": ["仪表盘", "圆环", "百分比", "苹果"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "FOCUS SCORE",
+        "title": "当前深度心流纯净度",
+        "percent": 94,
+        "secondaryPercent": 78,
+        "centerLabel": "心流指数",
+        "breakdown": [
+          { "label": "零干扰窗口", "value": "90 min" },
+          { "label": "脑力带宽占用", "value": "94%" },
+          { "label": "多巴胺稳定度", "value": "A+" }
+        ]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "title", "label": "仪表盘标题", "type": "text" },
+        { "key": "percent", "label": "主环百分比", "type": "number", "min": 0, "max": 100 },
+        { "key": "secondaryPercent", "label": "内环百分比", "type": "number", "min": 0, "max": 100 },
+        { "key": "centerLabel", "label": "环心标签", "type": "text" },
+        { "key": "breakdown", "label": "底部分项指标 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "data-price-slash",
+      "name": "价格/耗时暴击砍价",
+      "category": "data",
+      "categoryLabel": "数据图表",
+      "sourceLib": "animate-ui + Douyin Viral · 60fps",
+      "description": "原价/旧耗时卡片被猩红斜线瞬间劈断 + 屏幕微震 + 下方新数值重砸揭示与流光省钱胶囊。",
+      "tags": ["砍价", "成本对比", "暴击", "反转"],
+      "defaultThemeRole": "accent",
+      "defaultBackdrop": "spectrum-pulse-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "EFFICIENCY SLASH",
+        "headline": "组装一条高定 UI 视频需要多久？",
+        "oldLabel": "传统逐帧手写脚本",
+        "oldValue": "12 小时",
+        "newLabel": "极简积木 + Studio 流水线",
+        "newValue": 15,
+        "newPrefix": "",
+        "newSuffix": " 分钟",
+        "savingsBadge": "提速 48× · 零重复造轮子"
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "headline", "label": "场景提问标题", "type": "text" },
+        { "key": "oldLabel", "label": "旧方案说明", "type": "text" },
+        { "key": "oldValue", "label": "被划掉的旧数值", "type": "text" },
+        { "key": "newLabel", "label": "新方案说明", "type": "text" },
+        { "key": "newValue", "label": "新数字目标值", "type": "number" },
+        { "key": "newPrefix", "label": "新数值前缀", "type": "text" },
+        { "key": "newSuffix", "label": "新数值后缀", "type": "text" },
+        { "key": "savingsBadge", "label": "底部爆点徽章", "type": "text" }
+      ]
+    },
+    {
+      "type": "data-kpi-badges",
+      "name": "高密度 KPI 徽章集群",
+      "category": "data",
+      "categoryLabel": "数据图表",
+      "sourceLib": "shadcn + magicui · 60fps",
+      "description": "顶部核心锚点大卡 + 6 枚微倾角数据徽章顺序弹性弹出，适合成果盘点与硬核佐证。",
+      "tags": ["徽章", "KPI", "数据证明", "多卡"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "PROOF CLUSTER",
+        "heroValue": "98.6%",
+        "heroLabel": "全流程零闪帧稳定输出",
+        "badges": [
+          { "label": "复播率", "value": "+64%", "tone": "accent" },
+          { "label": "完播率", "value": "51.8%", "tone": "success" },
+          { "label": "单镜改稿", "value": "12 秒", "tone": "warn" },
+          { "label": "音画误差", "value": "0 ms", "tone": "accent" },
+          { "label": "风格统一", "value": "100%", "tone": "success" },
+          { "label": "导出帧率", "value": "60 FPS", "tone": "accent" }
+        ]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "heroValue", "label": "顶部核心大数", "type": "text" },
+        { "key": "heroLabel", "label": "核心大数说明", "type": "text" },
+        { "key": "badges", "label": "徽章矩阵 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "data-rank-race",
+      "name": "横向排行榜竞速条",
+      "category": "data",
+      "categoryLabel": "数据图表",
+      "sourceLib": "tremor + animate-ui · 60fps",
+      "description": "Top 4 排名进度条依次推进竞速，榜首自带流光描边与高光渐变，榜单盘点极佳。",
+      "tags": ["排行榜", "进度条", "榜单", "TopN"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "LEADERBOARD",
+        "title": "最耗费心智带宽的 4 大隐形杀手",
+        "items": [
+          { "name": "频繁切换社交聊天窗口", "score": 94, "suffix": "分" },
+          { "name": "无目的短视频信息流", "score": 86, "suffix": "分" },
+          { "name": "同时打开 30+ 浏览器标签", "score": 71, "suffix": "分" },
+          { "name": "未分类的桌面与通知红点", "score": 58, "suffix": "分" }
+        ]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "title", "label": "榜单主标题", "type": "text" },
+        { "key": "items", "label": "排行数据 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "mock-chat-stream",
+      "name": "拟真聊天气泡对话",
+      "category": "mockup",
+      "categoryLabel": "模拟界面",
+      "sourceLib": "iMessage + shadcn · 60fps",
+      "description": "苹果级毛玻璃聊天窗口，双边气泡按节拍弹性弹出 + 底部真实弹跳输入指示点。",
+      "tags": ["聊天", "对话", "微信", "剧情"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "contactName": "效率搭档 · Alex",
+        "statusText": "在线 · 极简模式",
+        "messages": [
+          { "sender": "them", "text": "你最近怎么做到每天 4 点就收工的？", "time": "14:02" },
+          { "sender": "me", "text": "把手机通知全关了，改用 90 分钟深度心流窗。", "time": "14:03" },
+          { "sender": "them", "text": "不怕漏掉老板的紧急消息吗？", "time": "14:03" },
+          { "sender": "me", "text": "只开 3 人白名单，98% 所谓“急事”其实都能等。", "time": "14:04" }
+        ]
+      },
+      "fields": [
+        { "key": "contactName", "label": "联系人名称", "type": "text" },
+        { "key": "statusText", "label": "在线状态文字", "type": "text" },
+        { "key": "messages", "label": "对话消息列表 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "mock-phone-app",
+      "name": "钛金属手机交互演示",
+      "category": "mockup",
+      "categoryLabel": "模拟界面",
+      "sourceLib": "iPhone Pro + magicui · 60fps",
+      "description": "带流光描边的钛金属手机机身 + 灵动岛 + 3 枚按节拍依次拨开的 iOS 绿色开关。",
+      "tags": ["手机", "开关", "演示", "苹果"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "appName": "Deep Flow OS",
+        "statusHeadline": "极简专注控制台",
+        "toggles": [
+          { "title": "静默群聊红点", "desc": "屏蔽非白名单横幅", "flipAt": 0.45 },
+          { "title": "灰度降噪界面", "desc": "减少高饱和多巴胺刺激", "flipAt": 0.9 },
+          { "title": "90 分钟心流锁", "desc": "锁定单任务专注窗", "flipAt": 1.35 }
+        ],
+        "calloutText": "3 项开关一键开启，即刻清场"
+      },
+      "fields": [
+        { "key": "appName", "label": "应用名称", "type": "text" },
+        { "key": "statusHeadline", "label": "屏幕主标题", "type": "text" },
+        { "key": "toggles", "label": "开关项配置 (JSON)", "type": "json" },
+        { "key": "calloutText", "label": "底部强调提示胶囊", "type": "text" }
+      ]
+    },
+    {
+      "type": "mock-os-windows",
+      "name": "桌面多视窗阶梯展开",
+      "category": "mockup",
+      "categoryLabel": "模拟界面",
+      "sourceLib": "macOS + Pixel OS · 60fps",
+      "description": "3 个错落层叠的操作系统窗口按节拍顺次弹出，自适应 macOS 玻璃与经典像素窗口。",
+      "tags": ["窗口", "桌面", "流程", "系统"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "DESKTOP WORKFLOW",
+        "windows": [
+          { "title": "01 · Copy.md", "tag": "STEP 1", "heading": "写清核心冲突与金句", "body": "系统自动识别数据指标、对比反差与高潮节点" },
+          { "title": "02 · StyleKit.json", "tag": "STEP 2", "heading": "一键锁死全片配色与音效", "body": "主视觉 70% 极简银白 + 高潮 30% 暗夜极光" },
+          { "title": "03 · Studio.app", "tag": "STEP 3", "heading": "实时预览 · 画布点选即改", "body": "拖拽分镜拍数，下游镜头与音效自动吸拍顺移" }
+        ]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "windows", "label": "多窗口内容 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "mock-search-reveal",
+      "name": "聚光搜索打字揭晓",
+      "category": "mockup",
+      "categoryLabel": "模拟界面",
+      "sourceLib": "Spotlight + Raycast · 60fps",
+      "description": "仿 macOS 聚焦搜索栏逐字打字输入问题，回车瞬间下拉展开高亮最优答案清单。",
+      "tags": ["搜索", "打字机", "揭晓", "效率"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "SPOTLIGHT SEARCH",
+        "query": "如何快速找回深度专注力？",
+        "results": [
+          { "title": "深度心流 90 分钟协议", "meta": "推荐方案 · 经 30 天实测效率提升 3.2×", "badge": "BEST" },
+          { "title": "iOS 免打扰白名单模板", "meta": "自动过滤 98% 非紧急红点与营销推送", "badge": "UI" },
+          { "title": "120 BPM 纯器乐节拍清单", "meta": "零歌词无干扰，稳定前额叶专注状态", "badge": "BGM" }
+        ]
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "query", "label": "搜索框打字内容", "type": "text" },
+        { "key": "results", "label": "下拉结果列表 (JSON)", "type": "json" }
+      ]
+    },
+    {
+      "type": "mock-danmu-comments",
+      "name": "多轨弹幕 + 置顶热评",
+      "category": "mockup",
+      "categoryLabel": "模拟界面",
+      "sourceLib": "magicui Marquee + Douyin · 60fps",
+      "description": "3 轨匀速平滑飘过的观众弹幕胶囊 + 底部热评第一玻璃卡与狂飙红心点赞数。",
+      "tags": ["弹幕", "评论", "社交证明", "互动"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 5,
+      "defaultProps": {
+        "eyebrow": "COMMUNITY ECHO",
+        "danmuLines": [
+          "太真实了，刚打开电脑就被弹窗带偏",
+          "苹果这个银白质感绝了！！",
+          "已经开启 90 分钟免打扰，效率直接翻倍",
+          "这就是我每天晚上焦虑的根本原因...",
+          "收藏了，明天上班第一件事照着设置",
+          "23 分钟切换税直接给我看醒了"
+        ],
+        "featuredUser": "@林深见鹿 · 热评第一",
+        "featuredComment": "照着关掉非白名单推送才三天，晚上 9 点第一次感觉大脑是清爽的，不再被掏空！",
+        "likesFrom": 1280,
+        "likesTo": 18940
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "danmuLines", "label": "弹幕文案数组 (JSON)", "type": "json" },
+        { "key": "featuredUser", "label": "置顶热评用户名", "type": "text" },
+        { "key": "featuredComment", "label": "热评正文", "type": "textarea" },
+        { "key": "likesFrom", "label": "点赞起始数", "type": "number" },
+        { "key": "likesTo", "label": "点赞目标数", "type": "number" }
+      ]
+    },
+    {
+      "type": "mock-dynamic-island",
+      "name": "苹果灵动岛弹性展开",
+      "category": "mockup",
+      "categoryLabel": "模拟界面",
+      "sourceLib": "iOS Dynamic Island + Spring · 60fps",
+      "description": "标志性纯黑灵动岛胶囊以弹性物理宽幅展开，内置实时音波律动条与专注倒计时。",
+      "tags": ["灵动岛", "苹果", "状态", "动效"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "compactLabel": "心流模式",
+        "expandedTitle": "深度心流 · 已锁定",
+        "expandedSubtitle": "已自动屏蔽 240 条通知 · 纯器乐节拍中",
+        "timerText": "89:59",
+        "caption": "一眼可见的状态反馈，无需解锁分神"
+      },
+      "fields": [
+        { "key": "compactLabel", "label": "收起态文案", "type": "text" },
+        { "key": "expandedTitle", "label": "展开态主标题", "type": "text" },
+        { "key": "expandedSubtitle", "label": "展开态副说明", "type": "text" },
+        { "key": "timerText", "label": "右侧计时数字", "type": "text" },
+        { "key": "caption", "label": "下方解释文案", "type": "text" }
+      ]
+    },
+    {
+      "type": "fx-slam-stamp",
+      "name": "重击盖章定调",
+      "category": "fx",
+      "categoryLabel": "情绪收尾",
+      "sourceLib": "Douyin Impact FX · 60fps",
+      "description": "结论大卡入场后，巨型斜角印章高空重砸落地 + 确定性镜头震动 + 冲击波光环，一锤定音。",
+      "tags": ["盖章", "震屏", "定调", "实锤"],
+      "defaultThemeRole": "accent",
+      "defaultBackdrop": "spectrum-pulse-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "eyebrow": "VERDICT",
+        "statement": "真正毁掉专注力的，从来不是手机本身",
+        "subStatement": "而是毫无边界的实时打断机制",
+        "stampText": "核心真相",
+        "stampColor": "#FF3B30"
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "statement", "label": "核心定调论断", "type": "textarea" },
+        { "key": "subStatement", "label": "补充副论断", "type": "text" },
+        { "key": "stampText", "label": "印章大字", "type": "text" },
+        { "key": "stampColor", "label": "印章颜色", "type": "color" }
+      ]
+    },
+    {
+      "type": "fx-hp-boss-bar",
+      "name": "Boss 血条/精力槽掉血",
+      "category": "fx",
+      "categoryLabel": "情绪收尾",
+      "sourceLib": "RPG HUD + Pixel/Apple · 60fps",
+      "description": "带残影黄条拖尾与漂浮伤害数字的游戏化精力槽，支持掉血警示与回血充能两种叙事。",
+      "tags": ["血条", "精力槽", "游戏化", "冲击"],
+      "defaultThemeRole": "accent",
+      "defaultBackdrop": "pixel-diorama-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "eyebrow": "ENERGY HUD",
+        "bossName": "今日大脑前额叶专注电量",
+        "fromHp": 100,
+        "toHp": 18,
+        "maxHp": 100,
+        "hitText": "-82% 弹窗暴击损耗",
+        "statusTag": "WARNING · 亟待重启"
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "bossName", "label": "血条名称", "type": "text" },
+        { "key": "fromHp", "label": "起始血量", "type": "number" },
+        { "key": "toHp", "label": "目标血量", "type": "number" },
+        { "key": "maxHp", "label": "满血上限", "type": "number" },
+        { "key": "hitText", "label": "漂浮伤害/增益文字", "type": "text" },
+        { "key": "statusTag", "label": "右上状态徽章", "type": "text" }
+      ]
+    },
+    {
+      "type": "fx-highlighter-quote",
+      "name": "双色马克笔划重点",
+      "category": "fx",
+      "categoryLabel": "情绪收尾",
+      "sourceLib": "Editorial Marker · 60fps",
+      "description": "特写段落中 2 处核心论点依次被双色荧光马克笔精准划亮，非重点文字微暗突出焦点。",
+      "tags": ["马克笔", "划重点", "金句", "科普"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "eyebrow": "HIGHLIGHTER NOTE",
+        "leadText": "顶级创作者的秘密从来不是更长的工作时间，而是保护好每天最初的",
+        "highlight1": "90 分钟黄金专注窗",
+        "middleText": "，把注意力从被动回应变成",
+        "highlight2": "主动创造的复利机器",
+        "tailText": "。",
+        "source": "摘录 · 《极简心流重启指南》"
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "leadText", "label": "前导文字", "type": "text" },
+        { "key": "highlight1", "label": "第一处划重点词", "type": "text" },
+        { "key": "middleText", "label": "中间过渡文字", "type": "text" },
+        { "key": "highlight2", "label": "第二处划重点词", "type": "text" },
+        { "key": "source", "label": "底部出处", "type": "text" }
+      ]
+    },
+    {
+      "type": "outro-cta-card",
+      "name": "苹果风互动收尾 CTA",
+      "category": "fx",
+      "categoryLabel": "情绪收尾",
+      "sourceLib": "Apple Minimal + magicui · 60fps",
+      "description": "圆角品牌方徽 + 极简收束金句 + 依序点亮的点赞/收藏/关注胶囊 + 评论区互动引导。",
+      "tags": ["结尾", "CTA", "点赞关注", "转化"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "aurora-mesh-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "brandMark": "FLOW",
+        "headline": "从今晚开始，把注意力还给自己",
+        "subtitle": "点赞收藏这期极简协议，下次走神时随时回看",
+        "actions": ["♥ 点赞", "★ 收藏", "＋ 关注"],
+        "loopPrompt": "评论区打「心流」，领取同款免打扰配置清单"
+      },
+      "fields": [
+        { "key": "brandMark", "label": "品牌方徽文字", "type": "text" },
+        { "key": "headline", "label": "收尾大标题", "type": "text" },
+        { "key": "subtitle", "label": "引导副标题", "type": "textarea" },
+        { "key": "actions", "label": "互动按钮数组 (JSON)", "type": "json" },
+        { "key": "loopPrompt", "label": "评论区互动话术", "type": "text" }
+      ]
+    },
+    {
+      "type": "outro-recap-checklist",
+      "name": "逐条打钩行动清单",
+      "category": "fx",
+      "categoryLabel": "情绪收尾",
+      "sourceLib": "shadcn Checklist · 60fps",
+      "description": "3~4 条实操行动要点依次滑入并在节拍上弹跳打上绿色对勾，鼓励观众截图收藏复播。",
+      "tags": ["清单", "打钩", "总结", "截图收藏"],
+      "defaultThemeRole": "primary",
+      "defaultBackdrop": "silver-grid-canvas",
+      "defaultBeats": 4,
+      "defaultProps": {
+        "eyebrow": "RECAP CHECKLIST",
+        "title": "极简心流 4 条行动清单",
+        "items": [
+          "关闭非核心 App 的锁屏横幅与红点",
+          "每天锁定至少 1 段 90 分钟深度专注窗",
+          "单屏单任务，清空桌面多余窗口与噪音",
+          "结束冲刺后集中 15 分钟统一回复消息"
+        ],
+        "footerNote": "截图保存 · 明天早上 9 点直接执行"
+      },
+      "fields": [
+        { "key": "eyebrow", "label": "顶部标签", "type": "text" },
+        { "key": "title", "label": "清单标题", "type": "text" },
+        { "key": "items", "label": "打钩清单项 (JSON)", "type": "json" },
+        { "key": "footerNote", "label": "底部收藏提示", "type": "text" }
+      ]
+    }
+  ],
+  "backdrops": [
+    {
+      "id": "aurora-mesh-canvas",
+      "name": "苹果柔光极光网格",
+      "description": "60fps 液态多光斑弥散极光 + 丝带光波 + 漂浮星尘，自动适配苹果银白柔光与暗夜深邃极光。",
+      "tags": ["苹果白", "暗夜极光", "柔光", "通用"]
+    },
+    {
+      "id": "silver-grid-canvas",
+      "name": "银白精密建筑网格",
+      "description": "苹果级银白透视地平线网格 + Keynote 同心圆环 + 扫光激光带 + 节拍高亮十字准星节点。",
+      "tags": ["银白", "网格", "极简", "科普"]
+    },
+    {
+      "id": "spectrum-pulse-canvas",
+      "name": "32段节拍频谱光环",
+      "description": "32 频段确定性节拍环形声浪 + 镜面倒影地板频谱，高潮数字与重拍卡点镜头专属。",
+      "tags": ["频谱", "卡点", "高潮", "律动"]
+    },
+    {
+      "id": "pixel-diorama-canvas",
+      "name": "HD-2D 像素黄昏微景",
+      "description": "阶梯抖动像素晚霞 + 视差群山剪影 + 体积丁达尔光束 + 漂浮像素余烬，复古与游戏风标配。",
+      "tags": ["像素", "HD-2D", "复古", "光束"]
+    },
+    {
+      "id": "artwork-scroll-canvas",
+      "name": "传世名画 · 原作真迹长卷运镜",
+      "description": "直接接入高清传世名画/游戏实机/参考原图，支持博物馆级长卷横移 (pan-scroll)、Ken Burns 推拉与竖轴垂降运镜，叠加可读性暗角与 60fps 矿物金箔微尘。",
+      "tags": ["原作真迹", "千里江山图", "名画长卷", "KenBurns", "中国传统"],
+      "defaultProps": {
+        "motion": "pan-scroll",
+        "direction": "rtl",
+        "opacity": 0.88,
+        "vignette": 0.48,
+        "goldDust": true
+      }
+    },
+    {
+      "id": "physical-ink-canvas",
+      "name": "物理水墨 · 宣纸枯笔飞白山水",
+      "description": "60fps 程序化生宣纸纤维肌理 + 18根分叉笔毫枯笔飞白远山 + 披麻皴干笔岩脉 + 湿边泼墨晕染与流动烟岚留白，零平滑矢量感。",
+      "tags": ["物理笔触", "水墨", "宣纸", "飞白", "中国传统"],
+      "defaultProps": {
+        "paperTone": "xuan",
+        "mistDensity": 1,
+        "intensity": 1,
+        "speed": 1
+      }
+    },
+    {
+      "id": "oil-impasto-canvas",
+      "name": "物理油画 · 流场厚涂笔触画布",
+      "description": "60fps 亚麻经纬画布底纹 + 260+ 旋涡流场 3D 油画厚涂笔触（含暗部厚涂投影、笔毫沟槽与受光高光笔脊），致敬梵高/莫奈物理颜料质感。",
+      "tags": ["物理笔触", "油画厚涂", "流场", "印象派", "艺术"],
+      "defaultProps": {
+        "daubCount": 260,
+        "swirlStrength": 1,
+        "intensity": 1,
+        "speed": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1045 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-05T09:37:53.675Z",
+  "items": [
+    {
+      "id": "riser-strobe-drop-reveal",
+      "name": "Riser快闪蓄力 → 大Drop闪白冲拳炸场",
+      "source": "custom",
+      "category": "转场卡点",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 5.625,
+      "previewType": "glitch-flash-cut",
+      "favorite": false,
+      "tags": [
+        "高爽感Drop",
+        "快闪蓄力",
+        "钻石狂潮同款",
+        "闪白冲拳",
+        "128BPM",
+        "先抑后扬"
+      ],
+      "description": "源自《王者万象棋》60s版「钻石狂潮」封神段落：前8拍鼓点抽空配合切分重音「短句硬切 → 单双字放大暴击 → 半拍巨钻急推聚能」，在副歌 Drop 零点同时触发径向闪白、镜头冲拳缩放、舞台灯阵全开与长虹玻璃金卡炸场，制造极致释放爽感。",
+      "usageHint": "放在全片核心机制或反转揭晓前的 Riser 蓄力段（如 All My People 的 0:26–0:30）：前 7.5 拍抽空底鼓做零残影硬切，最后半拍叠上升 Whoosh 聚能，Drop 零点同步释放底鼓+径向闪白+镜头 1.042x 冲拳+舞台追光脉冲。",
+      "presetFile": "presets/riser-strobe-drop-reveal.js"
+    },
+    {
+      "id": "hook-kinetic-title",
+      "name": "3秒黄金钩子·弹射大字",
+      "source": "builtin",
+      "category": "开场钩子",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 2.4,
+      "previewType": "hook-kinetic-title",
+      "favorite": true,
+      "tags": [
+        "开场",
+        "钩子",
+        "大字",
+        "荧光底条",
+        "完播率"
+      ],
+      "description": "弹性缩放落字 + 荧光高亮底条横扫 + 核心关键词爆点冲击，专攻抖音前 3 秒黄金停留。",
+      "usageHint": "放于视频 0~3 秒钩子句；主标题控制在 4~8 字，高亮词 2~4 字，搭配重低音 Whoosh/Pop 音效效果最佳。",
+      "presetFile": "presets/hook-kinetic-title.js",
+      "defaultParams": {
+        "kicker": "别再被坑了",
+        "headline": "真相居然这么离谱",
+        "highlight": "离谱",
+        "accent": "#FF3B5C",
+        "duration": 2.4
+      }
+    },
+    {
+      "id": "price-drop-counter",
+      "name": "价格跳水 / 数字翻滚暴击",
+      "source": "builtin",
+      "category": "数据数值",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 2.6,
+      "previewType": "price-drop-counter",
+      "favorite": true,
+      "tags": [
+        "数字滚动",
+        "价格",
+        "暴跌",
+        "经济拆解",
+        "对比"
+      ],
+      "description": "原价红线斜划作废 + 新数字高速翻滚回弹 + 涨跌幅徽章脉冲放大，强视觉反差。",
+      "usageHint": "适合经济拆解、性价比测评、数据暴涨/暴跌节点，可无缝映射到 engine.js 的 count + strike 动效。",
+      "presetFile": "presets/price-drop-counter.js",
+      "defaultParams": {
+        "label": "实际到手价",
+        "fromValue": 648,
+        "toValue": 99,
+        "prefix": "¥",
+        "badge": "-84.7%",
+        "accent": "#10B981"
+      }
+    },
+    {
+      "id": "slam-stamp",
+      "name": "重击盖章·结论定调",
+      "source": "builtin",
+      "category": "视觉特效",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 1.6,
+      "previewType": "slam-stamp",
+      "favorite": true,
+      "tags": [
+        "印章",
+        "重击",
+        "震动",
+        "结论",
+        "卡点"
+      ],
+      "description": "2.6x 视角俯冲猛砸 + 画面微震动 + 冲击波外环扩散，给核心结论一锤定音。",
+      "usageHint": "配合鼓点重拍或 Slam 音效，用于「实锤」「避雷」「必看」「血亏」「真相」等情绪定调节点。",
+      "presetFile": "presets/slam-stamp.js",
+      "defaultParams": {
+        "text": "彻底实锤",
+        "subtext": "VERIFIED · 100%",
+        "accent": "#EF4444",
+        "angle": -11
+      }
+    },
+    {
+      "id": "versus-split-card",
+      "name": "双阵营 PK 对比撕裂卡",
+      "source": "builtin",
+      "category": "卡片UI",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 3,
+      "previewType": "versus-split-card",
+      "favorite": false,
+      "tags": [
+        "对比",
+        "PK",
+        "VS",
+        "红蓝阵营",
+        "拆解"
+      ],
+      "description": "竖屏上下（横屏左右）双色卡片高速对撞滑入，中央 VS 能量徽章弹出，逐项亮灯比拼。",
+      "usageHint": "适合方案对比、新旧版本对比、误区 vs 正解；每侧 2~3 条短标签最清晰。",
+      "presetFile": "presets/versus-split-card.js",
+      "defaultParams": {
+        "leftTitle": "传统做法",
+        "leftValue": "耗时 6 小时",
+        "rightTitle": "AI 动效流",
+        "rightValue": "3 分钟出片",
+        "leftColor": "#64748B",
+        "rightColor": "#3B82F6"
+      }
+    },
+    {
+      "id": "danmaku-burst",
+      "name": "弹幕/热评标签高频爆发",
+      "source": "builtin",
+      "category": "卡片UI",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 2.8,
+      "previewType": "danmaku-burst",
+      "favorite": false,
+      "tags": [
+        "弹幕",
+        "评论",
+        "标签云",
+        "热点",
+        "共鸣"
+      ],
+      "description": "多条网友热评/关键词胶囊按错峰弹性曲线炸开堆叠，带微倾角与高亮焦点卡片。",
+      "usageHint": "用于「全网都在问」「评论区炸了」「痛点列举」段落，快速拉满信息密度和情绪共鸣。",
+      "presetFile": "presets/danmaku-burst.js",
+      "defaultParams": {
+        "items": [
+          "太真实了！",
+          "怎么做的求教程",
+          "省了3天工期",
+          "这动效好丝滑",
+          "直接抄作业"
+        ],
+        "accent": "#F59E0B"
+      }
+    },
+    {
+      "id": "spotlight-zoom-callout",
+      "name": "镜头推近 + 聚光圈选标注",
+      "source": "builtin",
+      "category": "镜头转场",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 2.6,
+      "previewType": "spotlight-zoom-callout",
+      "favorite": true,
+      "tags": [
+        "推镜",
+        "聚焦",
+        "圈选",
+        "标注",
+        "截图讲解"
+      ],
+      "description": "背景压暗聚光 + 相机平滑推镜至局部重点 + 动态框选描边与折线标注气泡滑入。",
+      "usageHint": "讲解界面截图、数据报表、合同条款或细节彩蛋时的必用镜头语言。",
+      "presetFile": "presets/spotlight-zoom-callout.js",
+      "defaultParams": {
+        "callout": "核心增长拐点 +340%",
+        "targetX": 0.62,
+        "targetY": 0.44,
+        "zoom": 1.45,
+        "accent": "#FACC15"
+      }
+    },
+    {
+      "id": "glitch-flash-cut",
+      "name": "故障 RGB 撕裂闪切转场",
+      "source": "builtin",
+      "category": "镜头转场",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 1.2,
+      "previewType": "glitch-flash-cut",
+      "favorite": false,
+      "tags": [
+        "故障风",
+        "RGB色差",
+        "闪切",
+        "转场",
+        "高能"
+      ],
+      "description": "青红 RGB 通道瞬间分离 + 横向扫描线错位切片 + 峰值高光闪切，强冲击力转场。",
+      "usageHint": "用于「但是！」「反转来了」或高能卡点切场景，持续时间控制在 0.35s~0.6s 干脆利落。",
+      "presetFile": "presets/glitch-flash-cut.js",
+      "defaultParams": {
+        "beforeText": "表面风平浪静",
+        "afterText": "底层彻底变天",
+        "intensity": 1,
+        "accent": "#06B6D4"
+      }
+    },
+    {
+      "id": "beat-pulse-camera",
+      "name": "128 BPM 鼓点镜头呼吸脉冲",
+      "source": "builtin",
+      "category": "音频节奏",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 3,
+      "previewType": "beat-pulse-camera",
+      "favorite": true,
+      "tags": [
+        "卡点",
+        "BPM",
+        "鼓点",
+        "镜头脉冲",
+        "节奏"
+      ],
+      "description": "锁定 BPM 节拍网格（如 128 BPM / 每拍 0.46875s），每拍精准触发弹性缩放、微旋转与边缘能量脉冲。",
+      "usageHint": "直接叠加在 60 秒卡点短片主舞台容器上，与 BGM 鼓点严丝合缝，瞬间提升节奏爽感。",
+      "presetFile": "presets/beat-pulse-camera.js",
+      "defaultParams": {
+        "bpm": 128,
+        "punchScale": 0.06,
+        "accent": "#A855F7",
+        "label": "128 BPM LOCK"
+      }
+    },
+    {
+      "id": "progress-bar-rank",
+      "name": "横向榜单动态柱状竞赛",
+      "source": "builtin",
+      "category": "数据数值",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 2.8,
+      "previewType": "progress-bar-rank",
+      "favorite": false,
+      "tags": [
+        "柱状图",
+        "排行榜",
+        "进度条",
+        "数据可视化"
+      ],
+      "description": "多条横向排名进度条错峰拉满，末端数字同步缓动计数，Top 1 项带流光金边高亮。",
+      "usageHint": "适合 Top 3~5 排行榜、占比拆解、性能跑分对比，竖屏阅读非常直观。",
+      "presetFile": "presets/progress-bar-rank.js",
+      "defaultParams": {
+        "title": "内容完播率对比",
+        "accent": "#38BDF8"
+      }
+    },
+    {
+      "id": "chat-bubble-pop",
+      "name": "聊天对话气泡连发弹窗",
+      "source": "builtin",
+      "category": "卡片UI",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 3.2,
+      "previewType": "chat-bubble-pop",
+      "favorite": false,
+      "tags": [
+        "微信聊天",
+        "气泡",
+        "对话",
+        "情景还原"
+      ],
+      "description": "模拟真实手机聊天界面，带「对方正在输入…」三点动画与左右消息气泡弹簧弹出。",
+      "usageHint": "用于还原粉丝提问、甲方需求吐槽、真实对话场景，搭配清脆消息提示音。",
+      "presetFile": "presets/chat-bubble-pop.js",
+      "defaultParams": {
+        "leftMsg": "这个动效做一条要多久？",
+        "rightMsg": "选中模板，AI 2分钟出片！",
+        "accent": "#22C55E"
+      }
+    },
+    {
+      "id": "typewriter-terminal",
+      "name": "极客终端 / AI 提示词打字机",
+      "source": "builtin",
+      "category": "文字排版",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 3,
+      "previewType": "typewriter-terminal",
+      "favorite": false,
+      "tags": [
+        "打字机",
+        "终端",
+        "CLI",
+        "代码",
+        "AI演示"
+      ],
+      "description": "macOS 终端窗口 + 命令提示符逐字输入 + 闪烁方块光标 + 实时输出高亮结果行。",
+      "usageHint": "适合 AI 工具演示、Prompt 展示、代码工作流教程、科技感过场。",
+      "presetFile": "presets/typewriter-terminal.js",
+      "defaultParams": {
+        "command": "npx vibe-motion render --9x16",
+        "output": "✓ Rendered 1080×1920 @ 60fps in 4.2s",
+        "accent": "#34D399"
+      }
+    },
+    {
+      "id": "timeline-milestone",
+      "name": "垂直时间轴节点递进",
+      "source": "builtin",
+      "category": "数据数值",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 3.2,
+      "previewType": "timeline-milestone",
+      "favorite": false,
+      "tags": [
+        "时间轴",
+        "历程",
+        "复盘",
+        "步骤",
+        "竖屏"
+      ],
+      "description": "发光中轴线自上而下绘制，关键时间圆点依次点亮扩散波纹并滑出步骤卡片。",
+      "usageHint": "极度契合 9:16 竖屏浏览习惯，适合「3步搞定」「事件时间线」「行业演变史」。",
+      "presetFile": "presets/timeline-milestone.js",
+      "defaultParams": {
+        "accent": "#60A5FA"
+      }
+    },
+    {
+      "id": "floating-kpi-cards",
+      "name": "毛玻璃 KPI 核心指标浮空卡",
+      "source": "builtin",
+      "category": "数据数值",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 2.8,
+      "previewType": "floating-kpi-cards",
+      "favorite": false,
+      "tags": [
+        "毛玻璃",
+        "KPI",
+        "卡片",
+        "金融科技",
+        "高级感"
+      ],
+      "description": "半透明玻璃拟态卡片带微 3D 透视浮入，配合动态缓动数字与上升趋势微曲线。",
+      "usageHint": "适合复盘战绩、商业分析、SaaS/产品亮点总结，提升整体高级视觉质感。",
+      "presetFile": "presets/floating-kpi-cards.js",
+      "defaultParams": {
+        "accent": "#818CF8"
+      }
+    },
+    {
+      "id": "colorize-wipe-transition",
+      "name": "黑白扫入彩色·情绪反转转场",
+      "source": "builtin",
+      "category": "镜头转场",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 2.4,
+      "previewType": "colorize-wipe-transition",
+      "favorite": false,
+      "tags": [
+        "黑白转彩色",
+        "扫光",
+        "转场",
+        "情绪反转",
+        "电影感"
+      ],
+      "description": "灵感来自 Vibe Motion colorize：画面先黑白柔焦，发光扫描线横扫后色彩唤醒并锐化回正。",
+      "usageHint": "用于「过去 vs 现在」「升级前后」「痛点切入解决方案」的高级氛围转场。",
+      "presetFile": "presets/colorize-wipe-transition.js",
+      "defaultParams": {
+        "label": "AWAKEN COLOR",
+        "accent": "#F472B6"
+      }
+    },
+    {
+      "id": "vm-pixel2motion",
+      "name": "pixel2motion · Logo 转平滑 SVG 动效",
+      "source": "vibe-motion",
+      "category": "视觉特效",
+      "stacks": [
+        "Remotion",
+        "HTML/Canvas",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 3,
+      "previewType": "vm-pixel2motion",
+      "favorite": true,
+      "tags": [
+        "Vibe Motion",
+        "Logo动效",
+        "SVG",
+        "品牌片头"
+      ],
+      "description": "将 PNG/JPG/截图里的 Logo 转成平滑、低复杂度、可动效化的 SVG，自动生成品牌 Logo Reveal 与交互 HTML/视频预览。",
+      "usageHint": "做频道片头、品牌揭幕或客户商单 Logo 动效时首选。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/pixel2motion",
+      "skillFile": "vibe-motion-skills/pixel2motion/SKILL.md"
+    },
+    {
+      "id": "vm-brand-launch-video-star",
+      "name": "brand-launch-video-star · 品牌/产品快节奏发布片",
+      "source": "vibe-motion",
+      "category": "开场钩子",
+      "stacks": [
+        "Remotion",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "durationSec": 15,
+      "previewType": "vm-brand-launch",
+      "favorite": true,
+      "tags": [
+        "Vibe Motion",
+        "产品发布片",
+        "快剪",
+        "SaaS",
+        "品牌广告"
+      ],
+      "description": "从官网或产品图出发，核验真实 Logo/字体/配色并设计逐帧时间线，生成 15~30 秒快节奏丝滑产品发布片。",
+      "usageHint": "适合 AI 产品发布、App 宣传片、官网动效快剪（可指定 9:16 竖屏中文版）。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/brand-launch-video-star",
+      "skillFile": "vibe-motion-skills/brand-launch-video-star/SKILL.md"
+    },
+    {
+      "id": "vm-fisheye-motion",
+      "name": "fisheye-motion · 屏摄鱼眼推镜聚焦",
+      "source": "vibe-motion",
+      "category": "镜头转场",
+      "stacks": [
+        "Remotion",
+        "HTML/Canvas",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 3,
+      "previewType": "vm-fisheye",
+      "favorite": true,
+      "tags": [
+        "Vibe Motion",
+        "鱼眼",
+        "屏摄",
+        "摩尔纹",
+        "推镜标注"
+      ],
+      "description": "WebGL 桶形畸变 + 屏幕摩尔纹 + 暗角，对任意图片/截图做「鱼眼推镜聚焦 + 黄色标注滑入」的 Remotion 视频。",
+      "usageHint": "科技测评、新闻热点截图放大解说时极具网感与辨识度。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/fisheye-motion",
+      "skillFile": "vibe-motion-skills/fisheye-motion/SKILL.md"
+    },
+    {
+      "id": "vm-colorize",
+      "name": "colorize · 黑白→彩色丁达尔旋焦转场",
+      "source": "vibe-motion",
+      "category": "镜头转场",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 2.5,
+      "previewType": "colorize-wipe-transition",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "黑白上色",
+        "旋焦",
+        "实况照片",
+        "转场"
+      ],
+      "description": "单彩渐变 + 动感模糊 + 丁达尔旋焦：黑白旋焦后彩色从左向右扫入并回正留光晕，支持图片/视频/实况照片拼片。",
+      "usageHint": "非常适合摄影展示、人物成长/作品集高燃混剪。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/colorize",
+      "skillFile": "vibe-motion-skills/colorize/SKILL.md"
+    },
+    {
+      "id": "vm-perspective-illusion",
+      "name": "perspective-illusion · 日式透视错觉 3D 循环",
+      "source": "vibe-motion",
+      "category": "3D动效",
+      "stacks": [
+        "Three.js",
+        "HTML/Canvas",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 4,
+      "previewType": "vm-perspective",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "透视错觉",
+        "3D",
+        "日式插画",
+        "循环"
+      ],
+      "description": "长焦平面插画场景通过推拉变焦和环绕运镜展开纵深错觉，适用于街道、路口、车站、房间等风格化背景。",
+      "usageHint": "适合作为口播情绪片头、城市文化/故事类视频视觉主画面。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/perspective-illusion",
+      "skillFile": "vibe-motion-skills/perspective-illusion/SKILL.md"
+    },
+    {
+      "id": "vm-remotion-candlestick",
+      "name": "remotion-candlestick · 金融 K 线蜡烛图动画",
+      "source": "vibe-motion",
+      "category": "数据数值",
+      "stacks": [
+        "Remotion",
+        "HTML/Canvas",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "durationSec": 4,
+      "previewType": "vm-candlestick",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "K线",
+        "金融",
+        "股市",
+        "Canvas"
+      ],
+      "description": "Remotion + Canvas 逐帧绘制深色交易终端风格动态 K 线蜡烛图，支持行情数据接入与时间线演进。",
+      "usageHint": "财经、商业分析、游戏经济拆解（如价格走势）极具专业感。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/remotion-candlestick",
+      "skillFile": "vibe-motion-skills/remotion-candlestick/SKILL.md"
+    },
+    {
+      "id": "vm-ruler-progress-render",
+      "name": "ruler-progress-render · 尺子刻度进度动画",
+      "source": "vibe-motion",
+      "category": "数据数值",
+      "stacks": [
+        "HTML/Canvas",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "durationSec": 2.5,
+      "previewType": "vm-ruler",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "尺子",
+        "刻度",
+        "进度条",
+        "极简"
+      ],
+      "description": "精密刻度尺滑动进度动画，可自定义文字与目标百分比/数值刻度，工业设计极简美学。",
+      "usageHint": "用于章节进度提示、测评打分条、数值量化过场。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/ruler-progress-render",
+      "skillFile": "vibe-motion-skills/ruler-progress-render/SKILL.md"
+    },
+    {
+      "id": "vm-claude-typer",
+      "name": "claude-typer · Claude Code CLI 打字演示",
+      "source": "vibe-motion",
+      "category": "文字排版",
+      "stacks": [
+        "HTML/Canvas",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "durationSec": 3,
+      "previewType": "typewriter-terminal",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "Claude Code",
+        "打字机",
+        "CLI"
+      ],
+      "description": "把任意提示词文本转换为逼真的 Claude Code CLI 命令行打字输入演示动画。",
+      "usageHint": "AI 教程类短视频展示 Prompt 输入过程的神器。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/claude-typer",
+      "skillFile": "vibe-motion-skills/claude-typer/SKILL.md"
+    },
+    {
+      "id": "vm-light-spotlight-render",
+      "name": "light-spotlight-render · 摆动聚光灯扫字 Reveal",
+      "source": "vibe-motion",
+      "category": "文字排版",
+      "stacks": [
+        "HTML/Canvas",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "durationSec": 3,
+      "previewType": "vm-spotlight",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "聚光灯",
+        "文字揭示",
+        "氛围感"
+      ],
+      "description": "摆动舞台聚光灯束扫过暗场文字触发渐显 Reveal，可配置文案、摆幅、辉光强度与背景色。",
+      "usageHint": "适合悬疑揭秘片头、高端金句收尾或章节大标题。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/light-spotlight-render",
+      "skillFile": "vibe-motion-skills/light-spotlight-render/SKILL.md"
+    },
+    {
+      "id": "vm-remotion-3d-ticker",
+      "name": "remotion-3d-ticker · 3D 照片瀑布流滚动墙",
+      "source": "vibe-motion",
+      "category": "3D动效",
+      "stacks": [
+        "Remotion",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 4,
+      "previewType": "vm-3d-ticker",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "照片墙",
+        "瀑布流",
+        "3D透视",
+        "案例展示"
+      ],
+      "description": "基于 Remotion 的无限循环 3D 透视照片/卡片多列滚动瀑布流，可自定义列数、方向与速度。",
+      "usageHint": "展示大量案例截图、作品合集、工具矩阵时的最佳视觉承载。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/remotion-3d-ticker",
+      "skillFile": "vibe-motion-skills/remotion-3d-ticker/SKILL.md"
+    },
+    {
+      "id": "vm-remotion-vinyl-player",
+      "name": "remotion-vinyl-player · 黑胶唱片机音乐动效",
+      "source": "vibe-motion",
+      "category": "音频节奏",
+      "stacks": [
+        "Remotion",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 4,
+      "previewType": "vm-vinyl",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "黑胶",
+        "唱片",
+        "音乐可视化",
+        "跑马灯"
+      ],
+      "description": "逼真黑胶唱片机动画，支持自定义专辑封面、歌名跑马灯循环与唱片连续旋转反光。",
+      "usageHint": "适合音乐推荐、播客切片、BGM 展示角标或情绪向短视频。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/remotion-vinyl-player",
+      "skillFile": "vibe-motion-skills/remotion-vinyl-player/SKILL.md"
+    },
+    {
+      "id": "vm-wechat-2d-render",
+      "name": "wechat-2d-render · 微信聊天 2D 气泡视频",
+      "source": "vibe-motion",
+      "category": "卡片UI",
+      "stacks": [
+        "Remotion",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 3.5,
+      "previewType": "chat-bubble-pop",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "微信",
+        "气泡",
+        "透明背景",
+        "Remotion"
+      ],
+      "description": "渲染微信聊天 2D 动效与视频消息气泡，支持透明背景导出，方便直接叠在口播画面上。",
+      "usageHint": "支持 Alpha 透明通道导出，直接丢进剪映或 Remotion 叠加使用。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/wechat-2d-render",
+      "skillFile": "vibe-motion-skills/wechat-2d-render/SKILL.md"
+    },
+    {
+      "id": "vm-threejs-earth-render",
+      "name": "threejs-earth-render · Three.js 3D 地球航线飞线",
+      "source": "vibe-motion",
+      "category": "3D动效",
+      "stacks": [
+        "Three.js",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "durationSec": 4,
+      "previewType": "vm-earth",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "3D地球",
+        "航线",
+        "飞线",
+        "宏观叙事"
+      ],
+      "description": "Puppeteer 确定性渲染 Three.js 3D 地球城市航线飞行动画，支持导出 GIF/MP4。",
+      "usageHint": "全球趋势、跨国事件、出海/供应链/地缘类宏大叙事必备镜头。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/threejs-earth-render",
+      "skillFile": "vibe-motion-skills/threejs-earth-render/SKILL.md"
+    },
+    {
+      "id": "vm-3d-chladni-render",
+      "name": "3d-chladni-render · 3D 克拉尼粒子声沙/宇宙网",
+      "source": "vibe-motion",
+      "category": "3D动效",
+      "stacks": [
+        "Three.js",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "durationSec": 4,
+      "previewType": "vm-chladni",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "粒子",
+        "克拉尼",
+        "音频驱动",
+        "科幻"
+      ],
+      "description": "确定性导出 3D 克拉尼粒子/动态宇宙网 MP4 或透明 ProRes MOV，支持音频驱动与粒子密度控制。",
+      "usageHint": "硬核科技、AI 底层原理、音乐可视化、科幻氛围背景。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/3d-chladni-render",
+      "skillFile": "vibe-motion-skills/3d-chladni-render/SKILL.md"
+    },
+    {
+      "id": "vm-printed-curtain-render",
+      "name": "printed-curtain-render · p5.js 物理线帘布料模拟",
+      "source": "vibe-motion",
+      "category": "视觉特效",
+      "stacks": [
+        "HTML/Canvas",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 3.5,
+      "previewType": "vm-curtain",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "p5.js",
+        "物理布料",
+        "线帘",
+        "艺术感"
+      ],
+      "description": "将图片和文字织进可交互 p5.js 线帘物理模拟，随独立丝线拉伸、飘动与散开。",
+      "usageHint": "海报艺术化揭幕、设计向/潮流向短视频极具记忆点。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/printed-curtain-render",
+      "skillFile": "vibe-motion-skills/printed-curtain-render/SKILL.md"
+    },
+    {
+      "id": "vm-procedural-fish-render",
+      "name": "procedural-fish-render · 程序化游动锦鲤动画",
+      "source": "vibe-motion",
+      "category": "视觉特效",
+      "stacks": [
+        "HTML/Canvas",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "16:9",
+        "9:16"
+      ],
+      "durationSec": 3.5,
+      "previewType": "vm-fish",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "程序化动画",
+        "生物力学",
+        "循环背景"
+      ],
+      "description": "逆向运动学脊柱驱动的循环游动程序化鱼动画，丝滑自然。",
+      "usageHint": "国风/极简/禅意过场或创意视觉点缀。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/procedural-fish-render",
+      "skillFile": "vibe-motion-skills/procedural-fish-render/SKILL.md"
+    },
+    {
+      "id": "vm-disney-animation-rule",
+      "name": "disney-animation-rule · 迪士尼 12 原则动效审查",
+      "source": "vibe-motion",
+      "category": "视觉特效",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion",
+        "Three.js",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 2,
+      "previewType": "vm-disney",
+      "favorite": true,
+      "tags": [
+        "Vibe Motion",
+        "缓动原则",
+        "挤压拉伸",
+        "质感升级",
+        "规范"
+      ],
+      "description": "将迪士尼动画 12 原则（挤压拉伸、预备动作、缓入缓出、跟随重叠等）系统注入代码动画生成与审查。",
+      "usageHint": "强烈建议与任意其他动效叠加勾选！能立刻消除 AI 生成动效的「僵硬机械感」。",
+      "installCmd": "npx skills add vibe-motion/skills",
+      "repoUrl": "https://github.com/vibe-motion/skills/tree/main/disney-animation-rule-skill",
+      "skillFile": "vibe-motion-skills/disney-animation-rule-skill/SKILL.md"
+    },
+    {
+      "id": "vm-eco-auto-motion",
+      "name": "auto-motion · SRT 字幕全自动生成 MG 视频",
+      "source": "vibe-motion",
+      "category": "镜头转场",
+      "stacks": [
+        "Remotion",
+        "HTML/Canvas",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 5,
+      "previewType": "timeline-milestone",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "SRT转视频",
+        "全自动",
+        "工作流"
+      ],
+      "description": "猫学长生态工作流：输入 transcription.srt 字幕文件，自动拆分镜头、批量生成 MG 动画并 FFmpeg 拼接导出 final.mp4。",
+      "usageHint": "已有口播配音和 SRT 字幕时，快速生成整条视频的分镜动效骨架。",
+      "installCmd": "git clone https://github.com/vibe-motion/auto-motion",
+      "repoUrl": "https://github.com/vibe-motion/auto-motion"
+    },
+    {
+      "id": "vm-eco-sound",
+      "name": "vibe-motion/sound · AI 演播室级音效搜索",
+      "source": "vibe-motion",
+      "category": "音频节奏",
+      "stacks": [
+        "HTML/Canvas",
+        "Remotion",
+        "Vibe Skill"
+      ],
+      "aspectRatios": [
+        "9:16",
+        "16:9"
+      ],
+      "durationSec": 2,
+      "previewType": "beat-pulse-camera",
+      "favorite": false,
+      "tags": [
+        "Vibe Motion",
+        "音效",
+        "SFX",
+        "Pixabay",
+        "Freesound"
+      ],
+      "description": "面向 AI Agent 的音效检索工具，聚合 Pixabay、Freesound、Mixkit、Kenney 并按人类反馈排序，一键配齐转场与点击音效。",
+      "usageHint": "动效必须配音效才有灵魂（Whoosh/Pop/Slam/Tick），做视频时可同步调用。",
+      "installCmd": "npx skills add vibe-motion/sound",
+      "repoUrl": "https://github.com/vibe-motion/sound"
+    }
+  ]
+}

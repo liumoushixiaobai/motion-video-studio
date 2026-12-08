@@ -1,0 +1,122 @@
+{
+  "version": "4.0.0",
+  "slug": "demo-hongren-zhedaicun",
+  "title": "弘仁（渐江）· 黄山冷峻几何折带皴 × 弹幕高频拆解",
+  "description": "严格遵循用户全库配方（kit-douyin-burst + ui-art-hongren-huangshan + danmaku-burst + sfx-whoosh-fast-hard）实装的 9:16 60fps 示范片：真迹原画运镜 + 物理多毛分叉枯笔折带皴引擎 + 干笔方折石块弹幕爆发 + 建筑级三法则实装 UI + 渐江朱砂石印重砸收尾，精确踩准 120 BPM 32 拍（16.00s）。",
+  "copy": "别再乱堆炫酷特效了，350 年前的中国极简大师弘仁，早就用几根枯笔折带皴画出了顶奢高级感。\n75% 素纸留白，方折硬朗如刀切几何，纯以枯笔渴墨中锋折带皴解构黄山奇石。\n把这套寒洁孤高的笔触直接搬进现代知识拆解 UI：75% 留白呼吸、20% 枯墨骨架、5% 朱印点睛。\n删繁就简，留白见山。",
+  "styleKitId": "kit-douyin-burst",
+  "pacingId": "pace-3sec-hook-punch",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "audio": {
+    "bpm": 120,
+    "beatOffsetSec": 0,
+    "bgmPath": "./audio/demo-120bpm.wav",
+    "bgmStartSec": 0,
+    "bgmGainDb": -4.5,
+    "sfxGainDb": 0,
+    "fadeInSec": 0.25,
+    "fadeOutSec": 0.65
+  },
+  "scenes": [
+    {
+      "id": "s01-opening-scroll",
+      "title": "01 · 寒洁开卷 · 真迹几何钩子",
+      "chapter": "钩子开卷",
+      "type": "custom:./scenes/HongrenOpeningScroll.tsx",
+      "themeRole": "primary",
+      "uiStyleId": "ui-art-hongren-huangshan",
+      "timing": { "mode": "beats", "count": 8 },
+      "transition": { "type": "cut", "durationSec": 0 },
+      "props": {
+        "colophonTitle": "清 · 渐江弘仁",
+        "colophonSub": "黄山枯笔折带皴真迹",
+        "hookBadge": "350 年前的中国极简大师",
+        "headlineTop": "别再乱堆炫酷特效了",
+        "headlineMain": "他用几根枯线，画出顶奢高级感",
+        "subtitle": "HONGREN · 枯笔折带皴 × 弹幕高频拆解",
+        "sealChar": "渐"
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -4, "note": "配方硬扫风开卷切入" },
+        { "atLocalBeat": 0.75, "role": "pop", "gainDb": -7, "note": "折带皴钩子石牌弹出" },
+        { "atLocalBeat": 2.0, "role": "click", "gainDb": -6, "note": "主标第二行定格" },
+        { "atLocalBeat": 3.1, "role": "impact", "gainDb": -7, "note": "渐江朱砂小印落款" }
+      ]
+    },
+    {
+      "id": "s02-danmaku-burst",
+      "title": "02 · 折带皴弹幕高频爆发 (danmaku-burst)",
+      "chapter": "弹幕爆发",
+      "type": "custom:./scenes/HongrenDanmakuBurst.tsx",
+      "themeRole": "accent",
+      "uiStyleId": "ui-art-hongren-huangshan",
+      "timing": { "mode": "beats", "count": 9 },
+      "transition": { "type": "whip-pan-up", "durationSec": 0.28 },
+      "props": {
+        "eyebrow": "DANMAKU BURST · 02 / 弹幕高频共振",
+        "title": "满屏留白，为何越看越高级？"
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -4, "note": "配方疾速切镜硬扫风切入弹幕场" },
+        { "atLocalBeat": 0.2, "role": "pop", "gainDb": -7, "note": "弹幕石牌 1 炸开" },
+        { "atLocalBeat": 0.7, "role": "pop", "gainDb": -8, "note": "弹幕石牌 2 炸开" },
+        { "atLocalBeat": 1.2, "role": "click", "gainDb": -7, "note": "弹幕石牌 3 炸开" },
+        { "atLocalBeat": 1.75, "role": "pop", "gainDb": -8, "note": "弹幕石牌 4 炸开" },
+        { "atLocalBeat": 2.4, "role": "impact", "gainDb": -3.5, "note": "中心冷黛青焦点石碑重击落位" },
+        { "atLocalBeat": 3.25, "role": "pop", "gainDb": -8, "note": "弹幕石牌 6 炸开" },
+        { "atLocalBeat": 3.85, "role": "click", "gainDb": -8, "note": "弹幕石牌 7 炸开" },
+        { "atLocalBeat": 4.45, "role": "pop", "gainDb": -8, "note": "弹幕石牌 8 炸开" },
+        { "atLocalBeat": 5.05, "role": "data", "gainDb": -7, "note": "弹幕石牌 9 共振收束" }
+      ]
+    },
+    {
+      "id": "s03-deconstruct-bento",
+      "title": "03 · 极简三法则 · 建筑级拆解 UI",
+      "chapter": "法则拆解",
+      "type": "custom:./scenes/HongrenDeconstructBento.tsx",
+      "themeRole": "primary",
+      "uiStyleId": "ui-art-hongren-huangshan",
+      "timing": { "mode": "beats", "count": 8 },
+      "transition": { "type": "whip-pan-left", "durationSec": 0.28 },
+      "props": {
+        "eyebrow": "ARCHITECTURAL UI · 03 / 可复用的知识拆解排版",
+        "title": "弘仁美学的 3 条极简设计铁律",
+        "voidRatio": 75,
+        "verdictHeadline": "留白 75% · 枯墨骨架 20% · 朱印重击 5%",
+        "verdictSubline": "传统山水寒洁气韵 × 现代信息排版效率 · 极简克制的高级感公式"
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -4, "note": "配方硬扫风切入建筑级 Bento" },
+        { "atLocalBeat": 0.5, "role": "data", "gainDb": -6, "note": "75% 留白比例干笔进度条拉满" },
+        { "atLocalBeat": 1.25, "role": "click", "gainDb": -7, "note": "法则 02 枯笔折带皴笔触卡浮现" },
+        { "atLocalBeat": 1.85, "role": "pop", "gainDb": -7, "note": "法则 03 四色冷逸矿物色板弹出" },
+        { "atLocalBeat": 2.75, "role": "impact", "gainDb": -5, "note": "底部冷黛青黄金公式横幅落定" }
+      ]
+    },
+    {
+      "id": "s04-outro-seal",
+      "title": "04 · 删繁就简 · 留白见山 + 渐江落款重砸",
+      "chapter": "全幅收尾",
+      "type": "custom:./scenes/HongrenOutroSeal.tsx",
+      "themeRole": "secondary",
+      "uiStyleId": "ui-art-hongren-huangshan",
+      "timing": { "mode": "beats", "count": 7 },
+      "transition": { "type": "fade-blur", "durationSec": 0.34 },
+      "props": {
+        "manifesto": "删繁就简 · 留白见山",
+        "creditLine": "弘仁（渐江）· 清初新安画派 · 黄山枯笔折带皴",
+        "sealChar": "渐",
+        "footerNote": "共享素材库 v4 · 弘仁皮肤 × 弹幕爆发 × 物理笔触引擎 实装"
+      },
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -5, "note": "配方硬扫风柔切入全幅博物馆装裱" },
+        { "atLocalBeat": 1.0, "role": "click", "gainDb": -8, "note": "「删繁就简 · 留白见山」题字浮现" },
+        { "atLocalBeat": 3.0, "role": "impact", "gainDb": -2.5, "note": "渐江残缺朱砂石印重击盖章定格" }
+      ]
+    }
+  ]
+}
