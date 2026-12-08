@@ -4,8 +4,17 @@ export type TransitionType =
   | 'cut'
   | 'flash-cut'
   | 'zoom-punch'
+  | 'zoom-through'
   | 'whip-pan-up'
+  | 'whip-pan-down'
   | 'whip-pan-left'
+  | 'whip-pan-right'
+  | 'diagonal-slash'
+  | 'split-curtain-v'
+  | 'split-curtain-h'
+  | 'spin-whip'
+  | 'perspective-flip'
+  | 'shutter-blinds'
   | 'fade-blur'
   | 'iris-wipe';
 
