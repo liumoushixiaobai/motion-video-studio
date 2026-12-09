@@ -1,0 +1,258 @@
+{
+  "version": "4.0.0",
+  "slug": "demo-showcase-trailer",
+  "title": "Motion Video Studio 官方开源宣传片 · 57.6s 跨千年美学纯代码大位移首映",
+  "description": "100% 纯代码渲染（0 张静态原图贴图！）× 14 幕串联 13 种不重复电影级大位移转场 × 96 拍 @ 100.000 BPM（57.60s）：从北宋双长卷动态笔触、弘仁枯笔折带皴、北斋浮世绘、蒙德里安网格 UI、梵高/穆夏/克里姆特流场油画，到第 06 幕「每切一选项整屏秒换 4 种截然不同 UI 世界（P5 → 弘仁 → 赛博朋克 2077 → 苹果毛玻璃）」、3A/独立游戏实时 HUD、4 拍东方弹拨独奏蓄能与 20 连拍方向甩镜核弹大 Drop，最后给出 4 步极简上手指南与 Studio AI Pin 实机换肤演示。默认配套纯数学合成 100 BPM 无版权东方电音轨（scripts/setup-demo-audio.mjs），亦可在 audio.bgmPath 自由替换为任意个人 100 BPM 曲目。",
+  "copy": "写一份代码分镜，跨 270 种世界美学，直出 60fps 电影级视频。\n双长卷反向横移《千里江山图》与《清明上河图》，物理枯笔折带皴与浮世绘木刻真实还原笔触与空气感。\n蒙德里安网格直接化为结构排版，梵高星月夜立体厚涂联动穆夏、克里姆特与康定斯基画廊横推。\n第 06 幕每切一个选项整屏瞬间变形，女神异闻录 5、弘仁宣纸、赛博朋克 2077 与苹果液态毛玻璃无缝跨界。\n四拍蓄能直冲 20 连拍跨千年狂切大 Drop，随后 4 步极简上手 + Studio 画布 AI Pin 所见即改，MIT 开源上线 GitHub。",
+  "styleKitId": "kit-minimal-duo",
+  "pacingId": "pace-3sec-hook-punch",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "audio": {
+    "bpm": 100,
+    "beatOffsetSec": 0,
+    "bgmPath": "./audio/demo-100bpm-eastern-electronic.wav",
+    "bgmStartSec": 0,
+    "bgmGainDb": -2.0,
+    "sfxGainDb": -1.5,
+    "fadeInSec": 0.2,
+    "fadeOutSec": 1.1
+  },
+  "scenes": [
+    {
+      "id": "act01-apple-hook",
+      "title": "01 · 苹果白银序幕 · 东方拨弦起势",
+      "chapter": "禅意起势",
+      "type": "custom:./scenes/PromoAct1Hook.tsx",
+      "themeRole": "primary",
+      "uiStyleId": "ui-apple-minimal",
+      "timing": { "mode": "beats", "count": 8 },
+      "transition": { "type": "cut", "durationSec": 0 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-soft", "role": "whoosh", "gainDb": -8, "note": "禅意首拍切入" },
+        { "atLocalBeat": 2.0, "role": "pop", "gainDb": -9, "note": "三纪元预览卡弹出" },
+        { "atLocalBeat": 4.0, "role": "data", "gainDb": -9, "note": "核心数据卡片亮起" },
+        { "atLocalBeat": 7.0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -6, "note": "传送门吸气准备穿透" }
+      ]
+    },
+    {
+      "id": "act02-song-scrolls",
+      "title": "02 · [空间穿透] 北宋双长卷 · 千里江山 × 清明上河",
+      "chapter": "古代真迹",
+      "type": "custom:./scenes/PromoAct2SongScrolls.tsx",
+      "themeRole": "primary",
+      "uiStyleId": "ui-art-wangximeng-landscape",
+      "timing": { "mode": "beats", "count": 8 },
+      "transition": { "type": "zoom-through", "durationSec": 0.44 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -5, "note": "空间穿透冲入北宋双长卷" },
+        { "atLocalBeat": 0.5, "role": "impact", "gainDb": -8, "note": "赤道展签横幅砸落" }
+      ]
+    },
+    {
+      "id": "act03-brush-diptych",
+      "title": "03 · [上下撕裂] 物理笔触引擎 · 弘仁折带皴 × 北斋浪潮",
+      "chapter": "古代真迹",
+      "type": "custom:./scenes/PromoAct3BrushDiptych.tsx",
+      "themeRole": "primary",
+      "uiStyleId": "ui-art-hongren-huangshan",
+      "timing": { "mode": "beats", "count": 8 },
+      "transition": { "type": "split-curtain-h", "durationSec": 0.42 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -4.5, "note": "上下巨幕撕裂切入物理笔触双屏" },
+        { "atLocalBeat": 0.8, "sfxId": "sfx-impact-deep-firm", "role": "impact", "gainDb": -6, "note": "8 套开源物理笔触引擎徽章落定" }
+      ]
+    },
+    {
+      "id": "act04-mondrian-grid",
+      "title": "04 · [3D巨碑翻转] 蒙德里安红黄蓝网格大位移 UI",
+      "chapter": "现代大师",
+      "type": "custom:./scenes/PromoAct4MondrianGrid.tsx",
+      "themeRole": "accent",
+      "uiStyleId": "ui-art-mondrian-grid",
+      "timing": { "mode": "beats", "count": 8 },
+      "transition": { "type": "perspective-flip", "durationSec": 0.46 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-impact-deep-firm", "role": "impact", "gainDb": -5, "note": "3D 巨碑翻转至蒙德里安" },
+        { "atLocalBeat": 0.5, "role": "click", "gainDb": -8, "note": "色块飞入锁格" },
+        { "atLocalBeat": 1.2, "role": "pop", "gainDb": -8, "note": "Tokens 与蓝块锁定" }
+      ]
+    },
+    {
+      "id": "act05-oil-masters",
+      "title": "05 · [旋转甩镜] 战鼓起势 · 梵高 × 穆夏 × 克里姆特 × 康定斯基",
+      "chapter": "战鼓爬升",
+      "type": "custom:./scenes/PromoAct5OilMasters.tsx",
+      "themeRole": "accent",
+      "uiStyleId": "ui-art-vangogh-starry",
+      "timing": { "mode": "beats", "count": 6 },
+      "transition": { "type": "spin-whip", "durationSec": 0.42 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -4, "note": "战鼓起势旋转甩镜切入" },
+        { "atLocalBeat": 2.0, "role": "pop", "gainDb": -8, "note": "横移画廊滑过克里姆特" }
+      ]
+    },
+    {
+      "id": "act06-persona-slash",
+      "title": "06 · [武士刀斜切] 每切一选项秒换整屏 UI（P5→弘仁→2077→苹果）",
+      "chapter": "游戏宇宙",
+      "type": "custom:./scenes/PromoAct6PersonaSlash.tsx",
+      "themeRole": "accent",
+      "uiStyleId": "ui-game-persona5",
+      "timing": { "mode": "beats", "count": 6 },
+      "transition": { "type": "diagonal-slash", "durationSec": 0.38 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-impact-deep-firm", "role": "impact", "gainDb": -3.5, "note": "选项 1：切入 P5 红黑狂潮 HUD" },
+        { "atLocalBeat": 1.5, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -4, "note": "选项 2：整屏秒切弘仁枯笔宣纸石牌 UI" },
+        { "atLocalBeat": 3.0, "sfxId": "sfx-impact-deep-firm", "role": "impact", "gainDb": -4, "note": "选项 3：整屏秒切赛博朋克 2077 电黄矩阵 HUD" },
+        { "atLocalBeat": 4.5, "sfxId": "sfx-pop-large-bubble", "role": "pop", "gainDb": -4, "note": "选项 4：整屏秒切苹果银白液态毛玻璃 UI" }
+      ]
+    },
+    {
+      "id": "act07-epic-games",
+      "title": "07 · [五叶百叶窗] 3A 史诗三联 · 黑神话 × 法环 × 塞尔达",
+      "chapter": "游戏宇宙",
+      "type": "custom:./scenes/PromoAct7EpicGames.tsx",
+      "themeRole": "accent",
+      "uiStyleId": "ui-game-blackmyth-wukong",
+      "timing": { "mode": "beats", "count": 8 },
+      "transition": { "type": "shutter-blinds", "durationSec": 0.44 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -4.5, "note": "五叶百叶窗大位移切入 3A 史诗" },
+        { "atLocalBeat": 0.8, "role": "impact", "gainDb": -7, "note": "艾尔登法环横幅飞入" },
+        { "atLocalBeat": 1.6, "role": "impact", "gainDb": -7, "note": "塞尔达王国之泪横幅飞入" }
+      ]
+    },
+    {
+      "id": "act08-indie-cyber",
+      "title": "08 · [右向甩镜] 双轨反向传送带 · 小丑牌 × 歧路 × 空洞 × 黑帝斯 × 2077",
+      "chapter": "游戏宇宙",
+      "type": "custom:./scenes/PromoAct8IndieCyberGames.tsx",
+      "themeRole": "accent",
+      "uiStyleId": "ui-game-cyberpunk-2077",
+      "timing": { "mode": "beats", "count": 8 },
+      "transition": { "type": "whip-pan-right", "durationSec": 0.36 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -4, "note": "右向高速甩镜冲入双轨反向传送带" },
+        { "atLocalBeat": 4.0, "role": "data", "gainDb": -7, "note": "传送带中段提速点缀" }
+      ]
+    },
+    {
+      "id": "act09-shamisen-riser",
+      "title": "09 · [高速上甩] 4 拍拨弦独奏蓄能 Riser (DROP!)",
+      "chapter": "高潮蓄能",
+      "type": "custom:./scenes/PromoAct12DropRiser.tsx",
+      "themeRole": "accent",
+      "uiStyleId": "ui-game-persona5",
+      "timing": { "mode": "beats", "count": 4 },
+      "transition": { "type": "whip-pan-up", "durationSec": 0.3 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "role": "click", "gainDb": -6, "note": "270 STYLES" },
+        { "atLocalBeat": 1.0, "role": "click", "gainDb": -5, "note": "16 TRANSITIONS" },
+        { "atLocalBeat": 2.0, "role": "click", "gainDb": -4.5, "note": "60 FPS ZERO DRIFT" },
+        { "atLocalBeat": 3.0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -3.5, "note": "DROP! 冲入高潮副歌" }
+      ]
+    },
+    {
+      "id": "act10-nuclear-montage",
+      "title": "10 · [重击冲拳] 高潮 DROP! 20 连拍方向甩镜跨界狂切",
+      "chapter": "核弹高潮",
+      "type": "custom:./scenes/PromoAct13MegaMontage.tsx",
+      "themeRole": "accent",
+      "uiStyleId": "ui-art-vangogh-starry",
+      "timing": { "mode": "beats", "count": 10 },
+      "transition": { "type": "zoom-punch", "durationSec": 0.3 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-impact-deep-firm", "role": "impact", "gainDb": -3, "note": "核弹级大 Drop 引爆" },
+        { "atLocalBeat": 1.0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -6, "note": "快切节拍强化 1" },
+        { "atLocalBeat": 2.0, "role": "click", "gainDb": -6, "note": "快切节拍强化 2" },
+        { "atLocalBeat": 3.0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -6, "note": "快切节拍强化 3" },
+        { "atLocalBeat": 4.0, "sfxId": "sfx-impact-deep-firm", "role": "impact", "gainDb": -4.5, "note": "中段重击" },
+        { "atLocalBeat": 5.0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -6, "note": "快切节拍强化 5" },
+        { "atLocalBeat": 6.0, "role": "click", "gainDb": -6, "note": "快切节拍强化 6" },
+        { "atLocalBeat": 7.0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -6, "note": "快切节拍强化 7" },
+        { "atLocalBeat": 8.0, "sfxId": "sfx-impact-deep-firm", "role": "impact", "gainDb": -4.5, "note": "尾段重击" },
+        { "atLocalBeat": 9.0, "role": "data", "gainDb": -6, "note": "20 连拍收束" }
+      ]
+    },
+    {
+      "id": "act11-tech-hardware",
+      "title": "11 · [左右对开巨门] 34 套标杆产品 · Teenage Eng × Nothing OS",
+      "chapter": "标杆产品",
+      "type": "custom:./scenes/PromoAct9TechProducts.tsx",
+      "themeRole": "primary",
+      "uiStyleId": "ui-web-teenage-eng",
+      "timing": { "mode": "beats", "count": 4 },
+      "transition": { "type": "split-curtain-v", "durationSec": 0.42 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -4.5, "note": "左右对开巨门展现标杆工业 UI" },
+        { "atLocalBeat": 0.8, "role": "pop", "gainDb": -7, "note": "Nothing OS 与 Apple 卡片落位" }
+      ]
+    },
+    {
+      "id": "act12-how-to-use",
+      "title": "12 · [重力下砸] 项目怎么用 · 4 步极简流水线 + 实机终端",
+      "chapter": "使用指南",
+      "type": "custom:./scenes/PromoAct5HowToUse.tsx",
+      "themeRole": "primary",
+      "uiStyleId": "ui-apple-minimal",
+      "timing": { "mode": "beats", "count": 8 },
+      "transition": { "type": "whip-pan-down", "durationSec": 0.36 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -5, "note": "重力下砸切入 4 步上手指南" },
+        { "atLocalBeat": 0.8, "role": "pop", "gainDb": -8, "note": "Step 01" },
+        { "atLocalBeat": 1.6, "role": "pop", "gainDb": -8, "note": "Step 02" },
+        { "atLocalBeat": 2.4, "role": "pop", "gainDb": -8, "note": "Step 03" },
+        { "atLocalBeat": 3.2, "role": "pop", "gainDb": -8, "note": "Step 04" },
+        { "atLocalBeat": 4.5, "role": "click", "gainDb": -7, "note": "深色终端命令浮现" }
+      ]
+    },
+    {
+      "id": "act13-ai-pin-demo",
+      "title": "13 · [虹膜扩散] Studio 画布 AI Pin 实时点选换肤演示",
+      "chapter": "实机交互",
+      "type": "custom:./scenes/PromoAct11StudioWeaponry.tsx",
+      "themeRole": "primary",
+      "uiStyleId": "ui-apple-minimal",
+      "timing": { "mode": "beats", "count": 4 },
+      "transition": { "type": "iris-wipe", "durationSec": 0.4 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-whoosh-fast-hard", "role": "whoosh", "gainDb": -5, "note": "虹膜光圈切入 Studio 画布" },
+        { "atLocalBeat": 1.3, "role": "click", "gainDb": -5, "note": "红色 AI Pin #01 精准落点" },
+        { "atLocalBeat": 2.1, "role": "pop", "gainDb": -5, "note": "画面瞬间完成弘仁折带皴重构" }
+      ]
+    },
+    {
+      "id": "act14-opensource-outro",
+      "title": "14 · [闪白重拍] GitHub MIT 开源首映名片收尾",
+      "chapter": "开源收尾",
+      "type": "custom:./scenes/PromoAct7Outro.tsx",
+      "themeRole": "primary",
+      "uiStyleId": "ui-apple-minimal",
+      "timing": { "mode": "beats", "count": 6 },
+      "transition": { "type": "flash-cut", "durationSec": 0.28 },
+      "props": {},
+      "localSfx": [
+        { "atLocalBeat": 0, "sfxId": "sfx-impact-deep-firm", "role": "impact", "gainDb": -4, "note": "闪白重拍落入开源名片" },
+        { "atLocalBeat": 1.0, "role": "pop", "gainDb": -7, "note": "GitHub 仓库卡片弹出" },
+        { "atLocalBeat": 2.0, "role": "data", "gainDb": -7, "note": "底部三枚徽章点亮定格" }
+      ]
+    }
+  ]
+}

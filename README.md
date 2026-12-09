@@ -22,6 +22,30 @@
 
 ## ✨ 实装效果展示 (Showcase)
 
+### 0. 🎬 官方 57.6 秒纯代码跨千年美学宣传片（0 张静态贴图 · 14 幕 · 13 种大位移转场）
+
+全片 `1080×1920 @ 60fps` 由 `Canvas 2D + SVG + React 19` 实时确定性代码渲染而成，跨越 **北宋青绿长卷 / 弘仁枯笔折带皴 / 北斋浮世绘 / 蒙德里安网格 / 梵高厚涂 / 女神异闻录 5 / 黑神话 / 赛博朋克 2077 / Teenage Engineering / Apple 液态毛玻璃** 等 20+ 种世界美学，并完整演示了 **4 步极简上手** 与 **Studio AI Pin 点选换肤**。
+
+<p align="center">
+  <a href="https://github.com/liumoushixiaobai/motion-video-studio/releases/download/v4.2.0/MotionVideoStudio_Showcase_57s_60fps.mp4">
+    <img alt="Download / Watch 57.6s 60fps Showcase MP4" src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%20%2F%20%E4%B8%8B%E8%BD%BD%2057.6s%2060fps%20%E5%AE%8C%E6%95%B4%E5%AE%A3%E4%BC%A0%E7%89%87%20MP4-0071E3?style=for-the-badge" />
+  </a>
+  &nbsp;
+  <a href="./videos/demo-showcase-trailer">
+    <img alt="Browse 14-Act Pure-Code Source" src="https://img.shields.io/badge/%E6%9F%A5%E7%9C%8B%2014%20%E5%B9%95%E7%BA%AF%E4%BB%A3%E7%A0%81%E5%B7%A5%E7%A8%8B%E6%BA%90%E7%A0%81-1D1D1F?style=for-the-badge" />
+  </a>
+</p>
+
+| 实机高能片段动态预览（一选项一世界 × Drop 狂切 × AI Pin） | 14 幕全风格总览（7×2 关键帧实拍） |
+| :---: | :---: |
+| ![Showcase Animated Highlight](./docs/images/showcase-highlight.gif) | ![14 Acts Showcase Grid](./docs/images/showcase-14acts-grid.jpg) |
+
+**亮点镜头 · 第 06 幕「每切一个选项，整屏 UI 秒换一套风格世界」**（`P5 红黑狂潮 → 弘仁枯笔宣纸 → 赛博朋克 2077 → 苹果液态毛玻璃`）：
+
+![Act 06 Four-World Live Skin Switch](./docs/images/showcase-act06-4styles.jpg)
+
+> 本地运行与导出这支宣传片只需：`npm run setup && npm run studio:showcase`（或 `npm run render:showcase` 直出 60fps MP4；详见 [videos/demo-showcase-trailer/README.md](./videos/demo-showcase-trailer/README.md)）。
+
 ### 1. 传世名画物理笔触实装 · 弘仁（渐江）《黄山枯笔折带皴》× 弹幕爆发 12 帧拼图自检
 不画廉价平滑矢量，融合 **真迹立轴运镜 + 6~8 束多毛分叉枯笔飞白 Canvas 引擎 + 折笔顿挫 + 干笔点苔 + 残缺朱砂石印**，直接实装为可复用知识拆解 UI：
 
@@ -43,6 +67,7 @@
 
 - **100% 确定性 60fps 渲染引擎（`studio-core`）**：
   - 彻底杜绝 `setTimeout` / `requestAnimationFrame` / `Math.random()` 造成的导出漂移与闪帧；所有动画纯函数驱动自 `useSceneClock()`（`globalT / localT / progress / beatPulse / frame`）。
+  - **16 套电影级大位移转场引擎**：支持 `zoom-through`、`split-curtain-v/h`、`perspective-flip`、`spin-whip`、`diagonal-slash`、`shutter-blinds`、`whip-pan-up/down/left/right`、`zoom-punch`、`iris-wipe`、`flash-cut` 等确定性纯函数转场。
   - **4 路独立 Headless Chrome 并行渲染** + 48kHz 立体声 FFmpeg BGM/SFX 自动混音与防削波限幅，支持一键生成 **12 帧拼图自检（Contact Sheet）** 与 **NLE 工程导出**。
   - **苹果银白桌面级实时预览 Studio**：支持顶部一键切肤、左侧实时改参数、中间 9:16 逻辑画布 **AI Pin 点选/框选/涂鸦微调**、右侧 Checkpoint 版本回滚、底部可拖拽时间轴与 WebAudio 实时混音。
 - **原作级物理笔触与 1:1 复刻铁律（`video-ui-kit`）**：
@@ -71,10 +96,11 @@ motion-video-studio/
 │   ├── ui-components-index.json # 1,699 开源 UI 组件与物理笔触着色器离线索引
 │   └── scripts/                 # 高清参考图拉取 & 开源 UI 仓库离线索引重建脚本
 ├── videos/                      # 轻量级视频工程（零重复脚手架，只含 storyboard.json + scenes/）
+│   ├── demo-showcase-trailer/   # 官方 57.6s 宣传片：14 幕纯代码跨千年美学 + 13 种大位移转场 (60fps)
 │   ├── demo-hongren-zhedaicun/  # 旗舰示范 1：弘仁《黄山枯笔折带皴》× 弹幕爆发拆解 (16s @ 60fps)
 │   └── demo-apple-minimal-flow/ # 旗舰示范 2：苹果极简白银 × Linear 暗夜极光心流重启 (19s @ 60fps)
 ├── scripts/
-│   ├── setup-demo-audio.mjs     # 纯数学合成免版权 120 BPM 示范音频轨（零外部版权依赖）
+│   ├── setup-demo-audio.mjs     # 纯数学合成免版权 100/120 BPM 示范音频轨（零外部版权依赖）
 │   └── sync-open-source-libs.mjs# 可选一键浅克隆开源物理笔触引擎与 React UI 组件库
 └── docs/images/                 # 项目界面与示范片拼图展示
 ```
@@ -97,7 +123,10 @@ npm run setup
 
 ### 2. 启动实时预览 Video Studio（带播放、改参数、AI Pin 与混音）
 ```bash
-# 打开弘仁枯笔折带皴示范片（默认 http://127.0.0.1:4173）
+# 打开官方 57.6s 跨千年美学纯代码宣传片（默认 http://127.0.0.1:4173）
+npm run studio:showcase
+
+# 打开弘仁枯笔折带皴示范片
 npm run studio:hongren
 
 # 或打开苹果极简心流重启示范片
@@ -106,10 +135,12 @@ npm run studio:apple
 
 ### 3. 一键生成 12 帧拼图自检（Contact Sheet）与 60fps MP4 成片
 ```bash
-# 生成 12 帧拼图自检 -> videos/demo-hongren-zhedaicun/.studio/contact-sheet.png
-npm run preview:hongren
+# 拼图自检 / 导出 57.6s 官方宣传片 -> videos/demo-showcase-trailer/out/
+npm run preview:showcase
+npm run render:showcase
 
-# 4 路并行渲染 1080×1920 @ 60fps 混音 MP4 -> videos/demo-hongren-zhedaicun/out/
+# 生成弘仁 12 帧拼图自检 / 导出 60fps MP4 -> videos/demo-hongren-zhedaicun/out/
+npm run preview:hongren
 npm run render:hongren
 ```
 
